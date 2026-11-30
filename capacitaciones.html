@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html lang="es">
+<head>
+<title>Capacitaciones</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="Css/estilocapacitaciones.css" rel="stylesheet"/>
+<link href="Css/avance02.css" rel="stylesheet"/><link href="Css/avance03.css" rel="stylesheet"/></head>
+<body>
+<header>
+<div class="contenedor">
+<img alt="Logo Safework Peru" height="auto" src="Imagenes/Logoprincipal.png" width="60px"/>
+<h1>Safework Peru</h1>
+</div>
+<nav>
+<ul>
+<li><a href="principal.html">Inicio</a></li>
+<li><a href="productos.html">Productos</a></li>
+<li><a class="activo" href="capacitaciones.html">Capacitaciones</a></li>
+<li><a href="clientes.html">Clientes</a></li>
+<li><a href="cotizar.html">Cotizar</a></li>
+<li><a href="contacto.html">Contactanos</a></li>
+<li><a href="AcercadeNosotros.html">Acerca de Nosotros</a></li>
+<li><a href="andamios.html">Andamios</a></li><li><a href="proteccion-caidas.html">Protección de caídas</a></li><li><a href="extintores.html">Extintores</a></li><li><a href="trajes-especializados.html">Trajes especializados</a></li><li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li><li><a href="blog-seguridad.html">Blog</a></li><li><a href="guia-epp.html">Guía EPP</a></li><li><a href="gestion-productos.html">Gestión de productos</a></li></ul>
+</nav>
+</header>
+<main>
+<section class="bienvenido">
+<h2>Aula Virtual de Seguridad Industrial</h2>
+<p>Seleciona un taller y registrate para realizar el curso</p>
+</section>
+<div class="capacitacion">
+<marquee behavior="scroll" direction="left" scrollamount="5">
+                    ¡Capacitacion disponible! Obten tu certificado de seguridad en EPC... 
+                </marquee>
+</div>
+<section class="multimedia">
+<h3><strong>Talleres tecnicos disponibles</strong></h3>
+</section>
+<section class="tabla">
+<div class="menu">
+<h4>Seleccion de un tema:</h4>
+<div class="menu1">
+<ul>
+<li>
+<div class="video1">
+<video controls="" preload="metadata" src="Videos/seguridadindustrial.mp4"></video>
+</div>
+<p><strong>Seguridad Industrial</strong></p>
+</li>
+<li>
+<div class="video1">
+<video controls="" preload="metadata" src="Videos/seguridadandamios.mp4"></video>
+</div>
+<p><strong>Seguridad de andamios</strong></p>
+</li>
+<li>
+<div class="video1">
+<video controls="" preload="metadata" src="Videos/seguridadcaidas.mp4"></video>
+</div>
+<p><strong>Seguridad de caidas</strong></p>
+</li>
+<li>
+<div class="video1">
+<video controls="" preload="metadata" src="Videos/seguridadusodeextintores.mp4"></video>
+</div>
+<p><strong>Seguridad en uso de extintores</strong></p>
+</li>
+<li>
+<div class="video1">
+<video controls="" preload="metadata" src="Videos/seguridadelectrica.mp4"></video>
+</div>
+<p><strong>Seguridad Eléctrica</strong></p>
+</li>
+<li>
+<div class="video1">
+<video controls="" preload="metadata" src="Videos/primerosauxilios.mp4"></video>
+</div>
+<p><strong>Primeros Auxilios</strong></p>
+</li>
+<li>
+<div class="video1">
+<video controls="" preload="metadata" src="Videos/epp.mp4"></video>
+</div>
+<p><strong>Uso de EPP</strong></p>
+</li>
+<li>
+<div class="video1">
+<video controls="" preload="metadata" src="Videos/ergonomialaboral.mp4"></video>
+</div>
+<p><strong>Ergonomía Laboral</strong></p>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<section class="formulario">
+<h4><strong>Inscribete de forma gratuita</strong></h4>
+<p>Completa tus datos personales para poder registrarte</p>
+<form action="#" class="formulario" id="formInscripcion" method="POST">
+<fieldset>
+<legend><strong>Datos Personales:</strong> </legend>
+<p>
+                            Nombres :
+                            <input name="nombre" required="required" placeholder="Escriba sus nombres completos" type="text"/>
+</p>
+<p>
+                            Apellidos: 
+                            <input name="apellidos" required="required" placeholder="Escribe tus apellidos" type="text"/>
+</p>
+<p>
+                            Correo Electronico: 
+                            <input name="correo" required="required" placeholder="Ingresa tu correo electronico" type="email"/>
+</p>
+<p>
+                            Seleciona el Curso:
+                            <select name="curso">
+<option value="seguridad">Seguridad Industrial</option>
+<option value="andamios">Seguridad de Andamios</option>
+<option value="caidas">Seguridad de Caidas</option>
+<option value="extintores">Seguridad de Extintores</option>
+<option value="electrica">Seguridad Electrica</option>
+<option value="auxilios">Primeros Auxilios</option>
+<option value="epp">Uso de EPP</option>
+<option value="laboral">Ergonomia Laboral</option>
+</select>
+</p>
+<p>
+<button type="submit">Registrarme</button>
+</p>
+</fieldset>
+</form>
+<div class="sw-note" hidden="" id="resultadoInscripcion"></div>
+</section>
+<section class="sw-section"><h2>Audio de orientación sobre seguridad industrial</h2><p>Escucha una breve orientación sobre prevención de riesgos y uso responsable de equipos de protección personal.</p><audio class="sw-audio" controls="" preload="metadata"><source src="Audios/seguridadindustrial.wav" type="audio/wav"/>Tu navegador no admite audio HTML5.</audio></section><section class="avance03-herramienta" id="laboratorioJS"><h2>Herramienta interactiva SafeWork Perú</h2><p>Ejemplo práctico de variables, arreglos, operadores, decisiones, ciclos, funciones y manipulación del DOM.</p><label for="cantidadDemo">Cantidad de equipos:</label><input id="cantidadDemo" max="100" min="1" type="number" value="2"/><label for="tipoDemo">Equipo:</label><select id="tipoDemo"><option value="">Seleccione un producto</option></select><button id="calcularDemo" type="button">Calcular presupuesto referencial</button><button id="ayudaDemo" type="button">Ayuda</button><div aria-live="polite" id="salidaDemo" role="status"></div></section><section class="avance03-herramienta" aria-label="Propiedades de navegación"><h2>Información del navegador</h2><p>Consulta el título, la página actual, el idioma y el ancho de la ventana mediante JavaScript.</p><button type="button" id="verNavegador">Mostrar información del navegador</button><div id="datosNavegador" aria-live="polite"></div></section></main>
+<footer>
+<div class="footer">
+<p>© 2026 <strong>Safework Peru</strong> -Derechos reservados a la empresa</p>
+<p>Curso: Taller de programacion | Avance de proyecto final</p>
+<p>Docente: MBA Mg. Ing. Rene Also Nieto Valencia</p>
+</div>
+</footer>
+<script src="Js/inventario.js"></script>
+<script src="Js/proyecto.js"></script>
+<script defer="" src="Js/avance03.js"></script></body>
+</html>
