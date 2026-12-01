@@ -1,8 +1,3 @@
-/* 
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/javascript.js to edit this template
- */
-
 // Función anónima que obtiene un elemento HTML por su ID mediante el DOM.
 const $ = function (id) {
     return document.getElementById(id);
