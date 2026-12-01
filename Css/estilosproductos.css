@@ -1,0 +1,210 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : 6 set. 2026
+    Author     : USER
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+header {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #2d2d2d;
+}
+
+header .contenedor {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+header .contenedor img {
+    max-width: 60px;
+    height: auto;
+}
+
+header .contenedor h1 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 10px 4px;
+    display: inline-block;
+    border-bottom: 3px solid transparent;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.activo {
+    color: #00cc44;
+    border-bottom: 3px solid #00cc44;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 30px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.bienvenida {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.bienvenida h2 {
+    color: #1a1a1a;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.alerta {
+    background-color: #fff3e0;
+    border-left: 5px solid #ff9800;
+    padding: 10px;
+    margin-bottom: 30px;
+    border-radius: 0 4px 4px 0;
+    font-weight: bold;
+}
+
+.productos,
+.nota {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 25px;
+    margin: 20px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.productos h3,
+.nota h3 {
+    color: #1a1a1a;
+    border-bottom: 2px solid #00cc44;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.tablaproductos {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.tablaproductos th,
+.tablaproductos td {
+    border: 1px solid #e0e0e0;
+    padding: 12px;
+    text-align: left;
+}
+
+.tablaproductos th {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+.tablaproductos tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+.nota {
+    text-align: center;
+    border-left: 5px solid #00cc44;
+}
+
+.nota a {
+    color: #00aa33;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: #bbb;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 992px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    .bienvenida h2 {
+        font-size: 22px;
+    }
+
+    .productos,
+    .nota {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    main {
+        padding: 20px 4%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .productos {
+        overflow-x: auto;
+    }
+}
