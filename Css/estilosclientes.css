@@ -6,6 +6,10 @@ Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this t
     Created on : 6 set. 2026
     Author     : USER
 */
+
+/* Inciso g: Archivo CSS externo - clientes.html. */
+
+/* Incisos e y g: Selector universal y tipografía. */
 * {
     margin: 0;
     padding: 0;
@@ -20,6 +24,7 @@ body {
     overflow-x: hidden;
 }
 
+/* Incisos d e i: Contenido multimedia responsivo. */
 img,
 video,
 iframe {
@@ -28,6 +33,7 @@ iframe {
     display: block;
 }
 
+/* Incisos c y j: Encabezado mediante Flexbox. */
 header {
     background-color: #1a1a1a;
     color: white;
@@ -44,6 +50,7 @@ header .contenedor {
     gap: 15px;
 }
 
+/* Inciso g: Personalización del logotipo y tipografía. */
 header .contenedor img {
     max-width: 60px;
     height: auto;
@@ -55,13 +62,17 @@ header .contenedor h1 {
     color: #ffffff;
 }
 
+/* Inciso j: Menú de navegación mediante Flexbox. */
 nav ul {
     list-style: none;
     display: flex;
     flex-wrap: wrap;
     gap: 25px;
+    margin: 0;
+    padding: 0;
 }
 
+/* Inciso h: Transiciones CSS en los enlaces. */
 nav ul li a {
     color: #ffffff;
     text-decoration: none;
@@ -79,6 +90,7 @@ nav ul li a.activo {
     border-bottom: 3px solid #00cc44;
 }
 
+/* Inciso j: Distribución del contenido mediante Grid Layout. */
 main {
     display: grid;
     grid-template-columns: 1fr;
@@ -88,6 +100,7 @@ main {
     margin: 0 auto;
 }
 
+/* Inciso e: Selectores, propiedades y valores CSS. */
 .bienvenida {
     text-align: center;
     margin-bottom: 25px;
@@ -115,7 +128,7 @@ main {
     border-radius: 8px;
     padding: 25px;
     margin: 20px 0;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
 }
 
 .clientes h3,
@@ -126,6 +139,7 @@ main {
     margin-bottom: 20px;
 }
 
+/* Inciso f: Personalización CSS de la tabla de clientes. */
 .tablaclientes {
     width: 100%;
     border-collapse: collapse;
@@ -145,6 +159,7 @@ main {
     color: white;
 }
 
+/* Incisos e y f: Pseudoclase para personalizar filas pares. */
 .tablaclientes tr:nth-child(even) {
     background-color: #f4f4f4;
 }
@@ -153,6 +168,7 @@ main {
     border-left: 5px solid #00cc44;
 }
 
+/* Inciso g: Personalización de tipografía de testimonios. */
 .testimonio blockquote {
     font-style: italic;
     margin-bottom: 12px;
@@ -163,6 +179,7 @@ main {
     color: #1a1a1a;
 }
 
+/* Incisos c y e: Personalización del pie de página. */
 footer {
     background-color: #1a1a1a;
     color: #bbb;
@@ -171,6 +188,7 @@ footer {
     margin-top: 40px;
 }
 
+/* Incisos i y j: Diseño responsivo mediante media queries y Flexbox. */
 @media (max-width: 992px) {
     header {
         flex-direction: column;
@@ -183,6 +201,7 @@ footer {
     }
 }
 
+/* Inciso i: Media query para dispositivos móviles. */
 @media (max-width: 480px) {
     body {
         font-size: 14px;
@@ -198,6 +217,7 @@ footer {
     }
 }
 
+/* Incisos f, i y j: Tabla y menú responsivos. */
 @media (max-width: 768px) {
     main {
         padding: 20px 4%;
