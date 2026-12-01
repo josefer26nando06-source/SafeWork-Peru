@@ -1,18 +1,126 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Blog de seguridad industrial de SafeWork Perú" name="description"/><title>Blog de seguridad industrial | SafeWork Perú</title><link href="Css/estilosprincipal.css" rel="stylesheet"/><link href="Css/avance02.css" rel="stylesheet"/><link href="Css/avance03.css" rel="stylesheet"/></head><body><header>
-<div class="contenedor">
-<img alt="Logo Safework Peru" height="auto" src="Imagenes/Logoprincipal.png" width="60"/>
-<h1>Safework Peru</h1>
-<nav>
-<ul>
-<li><a href="principal.html">Inicio</a></li>
-<li><a href="productos.html">Productos</a></li>
-<li><a href="capacitaciones.html">Capacitaciones</a></li>
-<li><a href="clientes.html">Clientes</a></li>
-<li><a href="cotizar.html">Cotizar</a></li>
-<li><a href="contacto.html">Contactanos</a></li>
-<li><a href="AcercadeNosotros.html">Acerca de Nosotros</a></li>
-<li><a href="andamios.html">Andamios</a></li><li><a href="proteccion-caidas.html">Protección de caídas</a></li><li><a href="extintores.html">Extintores</a></li><li><a href="trajes-especializados.html">Trajes especializados</a></li><li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li><li><a class="activo" aria-current="page" href="blog-seguridad.html">Blog</a></li><li><a href="guia-epp.html">Guía EPP</a></li></ul>
-</nav>
-</div>
-</header><main class="sw-section avance03-contenido"><h1>Consejos de seguridad industrial</h1><p>Información orientativa sobre prevención y seguridad en el trabajo. Sigue las indicaciones de profesionales y las normas aplicables.</p><div class="avance03-grid"><article class="sw-card"><img alt="Protección de cabeza" loading="lazy" src="Imagenes/cascoprincipal.jpeg" style="width:100%;max-height:210px;object-fit:cover"/><h2>Protección de cabeza</h2><p>Evalúa los riesgos del puesto antes de seleccionar un casco. Revisa su estado y sigue las instrucciones del fabricante.</p></article><article class="sw-card"><img alt="Prevención de incendios" loading="lazy" src="Imagenes/extintores.png" style="width:100%;max-height:210px;object-fit:cover"/><h2>Prevención de incendios</h2><p>Identifica rutas de evacuación, mantén las salidas despejadas y participa en capacitaciones.</p></article><article class="sw-card"><img alt="Trabajo en alturas" loading="lazy" src="Imagenes/arnes.jpeg" style="width:100%;max-height:210px;object-fit:cover"/><h2>Trabajo en alturas</h2><p>Utiliza sistemas de protección adecuados y solicita formación antes de realizar trabajos en altura.</p></article></div><section class="avance03-herramienta"><h2>Consulta interactiva</h2><label for="temaConsulta">Selecciona un tema:</label><select id="temaConsulta"><option value="cabeza">Protección de cabeza</option><option value="altura">Trabajo en alturas</option><option value="incendio">Prevención de incendios</option></select><button id="consultarTema" type="button">Mostrar recomendación</button><p aria-live="polite" id="resultadoTema"></p></section><p><a href="cotizar.html">Solicitar cotización</a> · <a href="preguntas-frecuentes.html">Preguntas frecuentes</a></p></main><footer><p>SafeWork Perú · Proyecto académico</p></footer><script defer="" src="Js/avance03.js"></script></body></html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width,initial-scale=1" name="viewport"/>
+        <meta content="Blog de seguridad industrial de SafeWork Perú" name="description"/>
+
+        <title>Blog de seguridad industrial | SafeWork Perú</title>
+
+        <link href="Css/estilosprincipal.css" rel="stylesheet"/>
+        <link href="Css/avance02.css" rel="stylesheet"/>
+        <link href="Css/avance03.css" rel="stylesheet"/>
+    </head>
+
+    <body>
+        <header>
+            <div class="contenedor">
+                <img src="Imagenes/Logoprincipal.png" alt="Logo Safework Peru"
+                     width="60" style="height: auto;">
+
+                <h1>Safework Peru</h1>
+
+                <nav>
+                    <ul>
+                        <li><a href="principal.html">Inicio</a></li>
+                        <li><a href="productos.html">Productos</a></li>
+                        <li><a href="capacitaciones.html">Capacitaciones</a></li>
+                        <li><a href="clientes.html">Clientes</a></li>
+                        <li><a href="cotizar.html">Cotizar</a></li>
+                        <li><a href="contacto.html">Contactanos</a></li>
+                        <li><a href="AcercadeNosotros.html">Acerca de Nosotros</a></li>
+                        <li><a href="andamios.html">Andamios</a></li>
+                        <li><a href="proteccion-caidas.html">Protección de caídas</a></li>
+                        <li><a href="extintores.html">Extintores</a></li>
+                        <li><a href="trajes-especializados.html">Trajes especializados</a></li>
+                        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+                        <li><a class="activo" aria-current="page" href="blog-seguridad.html">Blog</a></li>
+                        <li><a href="guia-epp.html">Guía EPP</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main class="sw-section avance03-contenido">
+            <h1>Consejos de seguridad industrial</h1>
+
+            <p>
+                Información orientativa sobre prevención y seguridad en el trabajo.
+                Sigue las indicaciones de profesionales y las normas aplicables.
+            </p>
+
+            <div class="avance03-grid">
+                <article class="sw-card">
+                    <img alt="Protección de cabeza"
+                         loading="lazy"
+                         src="Imagenes/cascoprincipal.jpeg"
+                         style="width:100%;max-height:210px;object-fit:cover"/>
+
+                    <h2>Protección de cabeza</h2>
+
+                    <p>
+                        Evalúa los riesgos del puesto antes de seleccionar un casco.
+                        Revisa su estado y sigue las instrucciones del fabricante.
+                    </p>
+                </article>
+
+                <article class="sw-card">
+                    <img alt="Prevención de incendios"
+                         loading="lazy"
+                         src="Imagenes/extintores.png"
+                         style="width:100%;max-height:210px;object-fit:cover"/>
+
+                    <h2>Prevención de incendios</h2>
+
+                    <p>
+                        Identifica rutas de evacuación, mantén las salidas
+                        despejadas y participa en capacitaciones.
+                    </p>
+                </article>
+
+                <article class="sw-card">
+                    <img alt="Trabajo en alturas"
+                         loading="lazy"
+                         src="Imagenes/arnes.jpeg"
+                         style="width:100%;max-height:210px;object-fit:cover"/>
+
+                    <h2>Trabajo en alturas</h2>
+
+                    <p>
+                        Utiliza sistemas de protección adecuados y solicita
+                        formación antes de realizar trabajos en altura.
+                    </p>
+                </article>
+            </div>
+
+            <section class="avance03-herramienta">
+                <h2>Consulta interactiva</h2>
+
+                <label for="temaConsulta">Selecciona un tema:</label>
+
+                <select id="temaConsulta">
+                    <option value="cabeza">Protección de cabeza</option>
+                    <option value="altura">Trabajo en alturas</option>
+                    <option value="incendio">Prevención de incendios</option>
+                </select>
+
+                <button id="consultarTema" type="button">
+                    Mostrar recomendación
+                </button>
+
+                <p aria-live="polite" id="resultadoTema"></p>
+            </section>
+
+            <p>
+                <a href="cotizar.html">Solicitar cotización</a> ·
+                <a href="preguntas-frecuentes.html">Preguntas frecuentes</a>
+            </p>
+        </main>
+
+        <footer>
+            <p>SafeWork Perú · Proyecto académico</p>
+        </footer>
+
+        <script defer="" src="Js/avance03.js"></script>
+    </body>
+</html>
