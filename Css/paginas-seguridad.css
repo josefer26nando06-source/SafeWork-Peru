@@ -1,21 +1,30 @@
-/* EXTINTORES Y TRAJES: MISMA IDENTIDAD DE PRINCIPAL.HTML */
-/* Reutiliza estilosprincipal.css y avance02.css; sin Bootstrap */
+/* Inciso g: CSS externo - extintores.html y trajes-especializados.html. */
+
+/* Inciso e: Personalización de colores, bordes y fondos. */
 .sw-hero {
     background: linear-gradient(110deg, #1a1a1a, #245d36);
     border-bottom: 5px solid var(--color-principal);
     border-radius: 8px;
 }
+
+/* Incisos e y g: Personalización de títulos y tipografía. */
 .sw-section > h2 {
     color: var(--color-oscuro);
     border-left: 5px solid var(--color-principal);
     padding-left: 12px;
     margin-bottom: 20px;
 }
+
 .sw-card {
     border-radius: 8px;
     border-top: 3px solid var(--color-principal);
 }
-.sw-card h3 { color: #126238; }
+
+.sw-card h3 {
+    color: #126238;
+}
+
+/* Incisos g e i: Personalización de imágenes responsivas. */
 .sw-detalle-imagen {
     display: block;
     width: 100%;
@@ -23,9 +32,23 @@
     border-radius: 8px;
     object-fit: cover;
 }
-.sw-button {background: #087c31;}
-.sw-button:hover {background:#03551d;}
+
+/* Inciso e: Personalización de botones y pseudoclase hover. */
+.sw-button {
+    background: #087c31;
+}
+
+.sw-button:hover {
+    background: #03551d;
+}
+
+/* Inciso i: Diseño responsivo mediante media queries. */
 @media (max-width: 600px) {
-    .sw-hero {padding: 25px 18px;}
-    .sw-detalle-imagen {max-height: 240px;}
+    .sw-hero {
+        padding: 25px 18px;
+    }
+
+    .sw-detalle-imagen {
+        max-height: 240px;
+    }
 }
