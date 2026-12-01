@@ -6,9 +6,13 @@ Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this t
     Created on : 4 set. 2026, 22:30:16
     Author     : USER
 */
+
+/* Inciso g: Archivo CSS externo - principal.html. */
+
+/* Incisos e y g: Personalización de colores y tipografía. */
 :root {
-    --color-principal: #00cc00; 
-    --color-oscuro: #1a1a1a;    
+    --color-principal: #00cc00;
+    --color-oscuro: #1a1a1a;
     --color-gris-claro: #f4f4f4;
     --fuente-principal: 'Arial', sans-serif;
 }
@@ -27,6 +31,7 @@ body {
     overflow-x: hidden;
 }
 
+/* Incisos d e i: Contenido multimedia responsivo. */
 img,
 video,
 iframe {
@@ -35,6 +40,7 @@ iframe {
     display: block;
 }
 
+/* Incisos c y e: Personalización del encabezado. */
 header {
     background-color: var(--color-oscuro);
     color: white;
@@ -44,15 +50,16 @@ header {
     z-index: 100;
 }
 
+/* Inciso j: Encabezado mediante Flexbox. */
 header .contenedor {
-    display: flex; 
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     width: 90%;
     max-width: 1200px;
     margin: 0 auto;
-    flex-wrap: wrap; 
+    flex-wrap: wrap;
 }
 
 header img {
@@ -64,27 +71,30 @@ header h1 {
     flex-grow: 1;
 }
 
+/* Inciso j: Menú de navegación mediante Flexbox. */
 header nav ul {
-    display: flex; 
+    display: flex;
     list-style: none;
     gap: 20px;
 }
 
+/* Inciso h: Transiciones CSS en el menú. */
 header nav ul li a {
     color: white;
     text-decoration: none;
     font-weight: bold;
     padding: 5px 10px;
-    transition: color 0.4s ease, border-bottom 0.4s ease; 
+    transition: color 0.4s ease, border-bottom 0.4s ease;
     border-bottom: 2px solid transparent;
 }
 
-header nav ul li a:hover, 
+header nav ul li a:hover,
 header nav ul li a.activo {
     color: var(--color-principal);
     border-bottom: 2px solid var(--color-principal);
 }
 
+/* Inciso d: Personalización del contenido multimedia. */
 .imagendecontenedor {
     width: 100%;
     background-color: #000;
@@ -93,10 +103,11 @@ header nav ul li a.activo {
 .carrusel {
     position: relative;
     width: 100%;
-    height: 500px; 
+    height: 500px;
     overflow: hidden;
 }
 
+/* Incisos h y j: Animación del carrusel y Flexbox. */
 .slide {
     position: absolute;
     top: 0;
@@ -112,6 +123,7 @@ header nav ul li a.activo {
     animation: cambiarAutomatico 16s infinite ease-in-out;
 }
 
+/* Incisos g e i: Personalización de imágenes responsivas. */
 .slide img {
     position: absolute;
     top: 0;
@@ -122,11 +134,24 @@ header nav ul li a.activo {
     z-index: 1;
 }
 
-.slide:nth-of-type(1) { animation-delay: 0s; }
-.slide:nth-of-type(2) { animation-delay: 4s; }
-.slide:nth-of-type(3) { animation-delay: 8s; }
-.slide:nth-of-type(4) { animation-delay: 12s; }
+/* Inciso h: Animación con retrasos de ejecución. */
+.slide:nth-of-type(1) {
+    animation-delay: 0s;
+}
 
+.slide:nth-of-type(2) {
+    animation-delay: 4s;
+}
+
+.slide:nth-of-type(3) {
+    animation-delay: 8s;
+}
+
+.slide:nth-of-type(4) {
+    animation-delay: 12s;
+}
+
+/* Incisos e y g: Personalización de textos y tipografía. */
 .contenido1 {
     position: relative;
     text-align: center;
@@ -156,14 +181,30 @@ header nav ul li a.activo {
     z-index: 25;
 }
 
+/* Inciso h: Animación mediante fotogramas keyframes. */
 @keyframes cambiarAutomatico {
-    0% { opacity: 0; }
-    3% { opacity: 1; }    
-    25% { opacity: 1; }   
-    28% { opacity: 0; }   
-    100% { opacity: 0; }
+    0% {
+        opacity: 0;
+    }
+
+    3% {
+        opacity: 1;
+    }
+
+    25% {
+        opacity: 1;
+    }
+
+    28% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
 }
 
+/* Inciso e: Selectores, propiedades y valores CSS. */
 .bienvenida {
     text-align: center;
     padding: 40px 20px;
@@ -176,6 +217,7 @@ header nav ul li a.activo {
     margin-bottom: 10px;
 }
 
+/* Inciso f: Personalización de marquee. */
 .alerta marquee {
     background-color: #ffcc00;
     color: var(--color-oscuro);
@@ -183,9 +225,10 @@ header nav ul li a.activo {
     font-weight: bold;
 }
 
+/* Inciso j: Grid Layout para el contenido principal. */
 .contenedor-principal {
-    display: grid; 
-    grid-template-columns: 2fr 1fr; 
+    display: grid;
+    grid-template-columns: 2fr 1fr;
     gap: 30px;
     width: 90%;
     max-width: 1200px;
@@ -202,6 +245,7 @@ header nav ul li a.activo {
     padding-left: 10px;
 }
 
+/* Inciso j: Flexbox para las especialidades. */
 .especialidad ul {
     display: flex;
     flex-wrap: wrap;
@@ -210,11 +254,12 @@ header nav ul li a.activo {
     margin-bottom: 35px;
 }
 
+/* Incisos h y j: Flexbox y transiciones en tarjetas. */
 .especialidad ul li {
     background: #ffffff;
     border: 1px solid #e0e0e0;
     border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
     padding: 20px;
     width: calc(50% - 10px);
     text-align: center;
@@ -225,11 +270,13 @@ header nav ul li a.activo {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
+/* Inciso h: Transformación mediante translateY. */
 .especialidad ul li:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
 }
 
+/* Incisos g e i: Imágenes responsivas de las especialidades. */
 .especialidad ul li img {
     width: 100%;
     max-width: 150px;
@@ -243,6 +290,7 @@ header nav ul li a.activo {
     color: #333333;
 }
 
+/* Incisos d y j: Contenido multimedia integrado con Grid Layout. */
 .video {
     grid-column: 1;
     background: white;
@@ -256,9 +304,10 @@ header nav ul li a.activo {
 
 video {
     border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
+/* Inciso j: Barra lateral mediante Grid Layout. */
 .lateral {
     grid-column: 2;
     grid-row: 1 / span 2;
@@ -276,6 +325,7 @@ video {
     list-style: none;
 }
 
+/* Inciso h: Transiciones de los elementos laterales. */
 .lateral ul li {
     margin-bottom: 12px;
     transition: transform 0.3s ease;
@@ -287,8 +337,9 @@ video {
     display: inline-block;
 }
 
+/* Inciso h: Transformaciones mediante translateX y skewX. */
 .lateral ul li:hover {
-    transform: translateX(8px) skewX(-5deg); 
+    transform: translateX(8px) skewX(-5deg);
 }
 
 .lateral a:hover {
@@ -296,6 +347,7 @@ video {
     color: var(--color-oscuro);
 }
 
+/* Incisos c y e: Personalización del pie de página. */
 footer {
     background-color: var(--color-oscuro);
     color: #aaa;
@@ -309,6 +361,7 @@ footer {
     color: white;
 }
 
+/* Incisos i y j: Diseño responsivo con media queries y Grid Layout. */
 @media (max-width: 1024px) {
     .contenedor-principal {
         grid-template-columns: 1fr;
@@ -322,6 +375,7 @@ footer {
     }
 }
 
+/* Incisos i y j: Diseño responsivo con Flexbox y Grid Layout. */
 @media (max-width: 768px) {
     header .contenedor {
         flex-direction: column;
@@ -369,6 +423,7 @@ footer {
     }
 }
 
+/* Inciso i: Media query para dispositivos móviles. */
 @media (max-width: 480px) {
     body {
         font-size: 14px;
@@ -384,4 +439,3 @@ footer {
         height: 250px;
     }
 }
-
