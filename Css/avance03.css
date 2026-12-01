@@ -1,2 +1,120 @@
-/* Avance 03: componentes internos, sin frameworks ni CDN */
-.avance03-contenido{max-width:1100px;margin:2rem auto;padding:1rem}.avance03-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}.avance03-grid article{padding:1rem;border:1px solid #ddd;border-radius:10px;background:#fff}.avance03-herramienta{max-width:1100px;margin:2rem auto;padding:1.2rem;border:1px solid #d6e4dc;border-radius:12px;background:#f4faf6;color:#193d2b}.avance03-herramienta label{display:block;margin:.8rem 0 .3rem}.avance03-herramienta input,.avance03-herramienta select{display:block;max-width:100%;padding:.65rem;border:1px solid #8ba89a;border-radius:5px}.avance03-herramienta button{margin:.8rem .5rem .3rem 0;padding:.7rem 1rem;border:0;border-radius:6px;background:#08783c;color:white;cursor:pointer}.avance03-herramienta button:hover{background:#065a2e}.avance03-modal{position:fixed;inset:0;background:#0009;z-index:9999;display:grid;place-items:center;padding:1rem}.avance03-modal[hidden]{display:none}.avance03-dialogo{background:white;color:#222;max-width:460px;width:100%;padding:1.5rem;border-radius:12px}.avance03-dialogo button{padding:.6rem 1rem;cursor:pointer}.avance03-herramienta #salidaDemo{margin-top:1rem;line-height:1.8}@media(max-width:600px){.avance03-grid{grid-template-columns:1fr}.avance03-herramienta{margin:1rem;padding:1rem}}
+/* Inciso g: Archivo CSS externo.
+   HTML: Páginas que incorporan las herramientas del avance 03. */
+
+.avance03-contenido {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+/* Inciso j: Diseño responsivo mediante Grid Layout. */
+
+.avance03-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.2rem;
+}
+
+/* Inciso e: Selectores, propiedades y valores CSS. */
+
+.avance03-grid article {
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+}
+
+/* Incisos d y e: Personalización de formularios y herramientas.
+   HTML: principal.html y capacitaciones.html (según sus selectores). */
+
+.avance03-herramienta {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 1.2rem;
+    border: 1px solid #d6e4dc;
+    border-radius: 12px;
+    background: #f4faf6;
+    color: #193d2b;
+}
+
+.avance03-herramienta label {
+    display: block;
+    margin: .8rem 0 .3rem;
+}
+
+.avance03-herramienta input,
+.avance03-herramienta select {
+    display: block;
+    max-width: 100%;
+    padding: .65rem;
+    border: 1px solid #8ba89a;
+    border-radius: 5px;
+}
+
+/* Inciso e: Personalización de botones y pseudoclase hover. */
+
+.avance03-herramienta button {
+    margin: .8rem .5rem .3rem 0;
+    padding: .7rem 1rem;
+    border: 0;
+    border-radius: 6px;
+    background: #08783c;
+    color: white;
+    cursor: pointer;
+}
+
+.avance03-herramienta button:hover {
+    background: #065a2e;
+}
+
+/* Incisos j y o: Ventana flotante mediante Grid Layout.
+   HTML: Página que contiene el botón ayudaDemo.
+   JS: avance03.js. */
+
+.avance03-modal {
+    position: fixed;
+    inset: 0;
+    background: #0009;
+    z-index: 9999;
+    display: grid;
+    place-items: center;
+    padding: 1rem;
+}
+
+.avance03-modal[hidden] {
+    display: none;
+}
+
+.avance03-dialogo {
+    background: white;
+    color: #222;
+    max-width: 460px;
+    width: 100%;
+    padding: 1.5rem;
+    border-radius: 12px;
+}
+
+.avance03-dialogo button {
+    padding: .6rem 1rem;
+    cursor: pointer;
+}
+
+/* Inciso e: Personalización de los resultados de la calculadora. */
+
+.avance03-herramienta #salidaDemo {
+    margin-top: 1rem;
+    line-height: 1.8;
+}
+
+/* Incisos i y j: Diseño responsivo con media queries y Grid Layout. */
+
+@media (max-width: 600px) {
+    .avance03-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .avance03-herramienta {
+        margin: 1rem;
+        padding: 1rem;
+    }
+}
