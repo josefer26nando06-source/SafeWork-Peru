@@ -1,0 +1,35 @@
+/* AVANCE 04: diseño propio, con Grid, Flexbox y media queries. */
+.gestion04 {max-width:1250px; min-width:0; gap:20px;}
+.gestion-hero {background:#1a1a1a;color:white;padding:28px;border-radius:12px;border-left:6px solid #00cc44;}
+.gestion-hero h2 {font-size:clamp(25px,4vw,36px);margin:5px 0 8px;}
+.gestion-etiqueta {font-size:12px;letter-spacing:1.6px;color:#8fe8ad;font-weight:bold;}
+.gestion-hero a {display:inline-block;color:#a7f6b8;font-weight:bold;margin-top:12px;}
+.gestion-aviso {font-size:14px;color:#d0d0d0;margin-top:10px;}
+.gestion-resumen {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;}
+.gestion-resumen article,.gestion-panel {background:white;border:1px solid #ddd;border-radius:10px;padding:20px;min-width:0;}
+.gestion-resumen h3 {font-size:14px;color:#555;}
+.gestion-resumen strong {display:block;font-size:clamp(22px,3vw,30px);color:#08783c;margin-top:6px;overflow-wrap:anywhere;}
+.gestion-panel h3 {font-size:20px;border-bottom:2px solid #00cc44;padding-bottom:10px;margin-bottom:16px;}
+.gestion-form,.gestion-filtros {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:end;}
+.gestion04 label {display:grid;gap:5px;font-size:14px;font-weight:bold;min-width:0;}
+.gestion04 input,.gestion04 textarea,.gestion04 select {width:100%;min-width:0;padding:10px;border:1px solid #aaa;border-radius:6px;background:white;color:#222;font:inherit;}
+.gestion04 input[readonly] {background:#eee;}
+.gestion04 :focus-visible {outline:3px solid #258c53;outline-offset:2px;}
+.gestion-ancho {grid-column:1/-1;}
+.gestion-acciones {display:flex;flex-wrap:wrap;gap:7px;align-items:center;}
+.gestion04 button {border:1px solid transparent;border-radius:6px;padding:9px 13px;cursor:pointer;font-weight:bold;background:#08783c;color:white;}
+.gestion04 button:hover {filter:brightness(.9);}
+.gestion04 button.gestion-secundario {background:#e8f2eb;color:#145b30;border-color:#abc9b5;}
+.gestion04 button.gestion-eliminar {background:#a82828;color:white;}
+.gestion-mensaje {margin-top:10px;color:#08783c;font-weight:bold;}
+.gestion-mensaje.gestion-error {color:#a82828;}
+#cantidadResultados {margin:15px 0 8px;color:#555;font-size:14px;}
+.gestion-tabla {overflow-x:auto;max-width:100%;border:1px solid #ddd;border-radius:6px;}
+.gestion-tabla table {width:100%;border-collapse:collapse;min-width:900px;}
+.gestion-tabla th,.gestion-tabla td {text-align:left;padding:10px;border-bottom:1px solid #ddd;vertical-align:middle;font-size:14px;overflow-wrap:anywhere;}
+.gestion-tabla th {background:#1a1a1a;color:white;}
+.gestion-tabla tr:nth-child(even) {background:#f5f8f6;}
+.gestion-tabla td.gestion-acciones {display:table-cell;white-space:nowrap;}
+.gestion-tabla td button {margin:2px;}
+@media(max-width:850px){.gestion-form,.gestion-filtros{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:550px){.gestion-resumen,.gestion-form,.gestion-filtros{grid-template-columns:1fr;}.gestion-hero,.gestion-panel{padding:15px;}.gestion-resumen article{padding:14px;}}
