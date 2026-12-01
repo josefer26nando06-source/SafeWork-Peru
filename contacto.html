@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<!DOCTYPE html>
+
+<!-- Inicio del documento HTML y definición del idioma -->
+<html lang="es">
+<head>
+<!-- Permite utilizar correctamente caracteres especiales -->
+<meta charset="utf-8"/>
+<!-- Hace que la página se adapte a diferentes tamaños de pantalla -->
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- Descripción general de la página -->
+<meta content="Contacto y atención al cliente de SafeWork Perú" name="description"/>
+<!-- Palabras clave relacionadas con el contenido -->
+<meta content="contacto, seguridad industrial, atención, reclamos" name="keywords"/>
+<!-- Autor del sitio web -->
+<meta content="SafeWork Perú" name="author"/>
+<!-- Título mostrado en la pestaña del navegador -->
+<title>Contactos - SafeWork Perú</title>
+<!-- Inicio de los estilos CSS internos -->
+<link href="Css/estilocontacto.css" rel="stylesheet"/><link href="Css/avance02.css" rel="stylesheet"/><link href="Css/avance03.css" rel="stylesheet"/></head>
+<body>
+<!-- =====================================================
+             ENCABEZADO DE LA PÁGINA
+             Contiene el logo, título y menú de navegación
+             ===================================================== -->
+<header>
+<!-- Logo principal del sitio -->
+<img alt="Logo SafeWork Perú" src="Imagenes/Logoprincipal.png"/>
+<!-- Nombre de la empresa -->
+<h1>Safework Peru</h1>
+<!-- Menú de navegación -->
+<nav>
+<a href="principal.html">Inicio</a>
+<a href="productos.html">Productos</a>
+<a href="capacitaciones.html">Capacitaciones</a>
+<a href="clientes.html">Clientes</a>
+<a href="cotizar.html">Cotizar</a>
+<a class="activo" href="contacto.html">Contactanos</a>
+<a href="AcercadeNosotros.html">Acerca de Nosotros</a>
+<a href="andamios.html">Andamios</a><a href="proteccion-caidas.html">Protección de caídas</a><a href="extintores.html">Extintores</a> <a href="trajes-especializados.html">Trajes especializados</a><a href="preguntas-frecuentes.html">Preguntas frecuentes</a>
+<a href="blog-seguridad.html">Blog</a>
+<a href="guia-epp.html">Guía EPP</a>
+</nav>
+</header>
+<!-- =====================================================
+             CONTENIDO PRINCIPAL DE LA PÁGINA
+             ===================================================== -->
+<main>
+<!-- Sección de presentación del área de contacto -->
+<section class="titulo">
+<h2>Contacta con SafeWork Perú</h2>
+<p>
+                    Nuestro equipo está disponible para atender consultas
+                    relacionadas con productos, capacitaciones,
+                    cotizaciones y servicios de seguridad industrial.
+                </p>
+</section>
+<!-- =====================================================
+                     INFORMACIÓN GENERAL DE LA EMPRESA
+                     ===================================================== -->
+<section class="contenedor">
+<h2>Información de la Empresa</h2>
+<!-- Nombre de la empresa -->
+<p>
+<strong>Empresa:</strong>
+                    SafeWork Perú
+                </p>
+<!-- Especialidad de la empresa -->
+<p>
+<strong>Especialidad:</strong>
+                    Seguridad Industrial y Prevención de Riesgos
+                </p>
+<!-- Ubicación referencial -->
+<p>
+<strong>Ubicación:</strong>
+                    Lima - Perú
+                </p>
+<!-- Número de contacto -->
+<p>
+<strong>Teléfono:</strong>
+                    999 888 777
+                </p>
+<!-- Correo de contacto -->
+<p>
+<strong>Correo:</strong>
+                    contacto@safeworkperu.com
+                </p>
+</section>
+<!-- =====================================================
+                     HORARIO DE ATENCIÓN
+                     Se utiliza una tabla para organizar los horarios
+                     ===================================================== -->
+<section class="contenedor">
+<h2>Horario de Atención</h2>
+<div class="sw-tabla-responsive"><table>
+<!-- Encabezados de la tabla -->
+<tr>
+<th>Día</th>
+<th>Horario</th>
+</tr>
+<!-- Horario de lunes a viernes -->
+<tr>
+<td>Lunes a Viernes</td>
+<td>8:00 a.m. - 6:00 p.m.</td>
+</tr>
+<!-- Horario del sábado -->
+<tr>
+<td>Sábado</td>
+<td>9:00 a.m. - 1:00 p.m.</td>
+</tr>
+<!-- Horario del domingo -->
+<tr>
+<td>Domingo</td>
+<td>No hay atención</td>
+</tr>
+</table></div>
+</section>
+<!-- =====================================================
+                     SERVICIOS Y CONSULTAS DISPONIBLES
+                     ===================================================== -->
+<section class="contenedor">
+<h2>¿En qué podemos ayudarte?</h2>
+<!-- Lista de temas sobre los cuales se puede solicitar información -->
+<ul>
+<li>
+                        Información sobre productos de seguridad industrial.
+                    </li>
+<li>
+                        Consultas sobre cascos y equipos de protección.
+                    </li>
+<li>
+                        Información sobre extintores.
+                    </li>
+<li>
+                        Consultas sobre trabajos en altura y andamios.
+                    </li>
+<li>
+                        Información sobre protección de caídas.
+                    </li>
+<li>
+                        Información sobre trajes especializados.
+                    </li>
+<li>
+                        Consultas sobre capacitaciones.
+                    </li>
+<li>
+                        Seguimiento de cotizaciones.
+                    </li>
+</ul>
+</section>
+<!-- =====================================================
+                     FORMULARIO DE CONTACTO
+                     Permite registrar una consulta del usuario
+                     ===================================================== -->
+<section class="contenedor">
+<h2>Formulario de Contacto</h2>
+<!-- Inicio del formulario -->
+<form id="formContacto">
+<!-- Campo para nombres y apellidos -->
+<label for="nombre">
+                        Nombres y Apellidos:
+                    </label>
+<input id="nombre" name="nombre" required="" type="text"/>
+<!-- Campo para el nombre de la empresa -->
+<label for="empresa">
+                        Empresa:
+                    </label>
+<input id="empresa" name="empresa" type="text"/>
+<!-- Campo para el correo electrónico -->
+<label for="correo">
+                        Correo Electrónico:
+                    </label>
+<input id="correo" name="correo" required="" type="email"/>
+<!-- Campo para número telefónico -->
+<label for="telefono">
+                        Teléfono:
+                    </label>
+<input id="telefono" name="telefono" type="tel"/>
+<!-- Lista para seleccionar el tipo de consulta -->
+<label for="asunto">
+                        Asunto:
+                    </label>
+<select id="asunto" name="asunto">
+<option>
+                            Consulta sobre Productos
+                        </option>
+<option>
+                            Consulta sobre Capacitaciones
+                        </option>
+<option>
+                            Consulta sobre Cotización
+                        </option>
+<option>
+                            Consulta General
+                        </option>
+</select>
+<!-- Área donde el usuario escribe su mensaje -->
+<label for="mensaje">
+                        Mensaje:
+                    </label>
+<textarea id="mensaje" name="mensaje" required="" rows="6"></textarea>
+<!-- Botón para enviar la consulta -->
+<input type="submit" value="Enviar Consulta"/>
+<!-- Botón para limpiar todos los campos -->
+<input type="reset" value="Limpiar"/>
+</form>
+<div class="sw-note" hidden="" id="resultadoContacto"></div>
+</section>
+<!-- =====================================================
+                     LIBRO DE RECLAMACIONES
+                     Permite registrar quejas o reclamos
+                     ===================================================== -->
+<section class="contenedor">
+<h2>Libro de Reclamaciones</h2>
+<!-- Explicación de la función de esta sección -->
+<p>
+                    Registra aquí una queja o reclamo relacionado
+                    con la atención, productos o servicios de
+                    SafeWork Perú.
+                </p>
+<!-- Inicio del formulario de reclamos -->
+<form id="formReclamo">
+<!-- Campo para ingresar el DNI -->
+<label for="dni">
+                        DNI:
+                    </label>
+<input id="dni" maxlength="8" name="dni" required="" type="text"/>
+<!-- Campo para el nombre del usuario -->
+<label for="nombreReclamo">
+                        Nombres y Apellidos:
+                    </label>
+<input id="nombreReclamo" name="nombreReclamo" required="" type="text"/>
+<!-- Campo para el correo del usuario -->
+<label for="correoReclamo">
+                        Correo Electrónico:
+                    </label>
+<input id="correoReclamo" name="correoReclamo" required="" type="email"/>
+<!-- Permite seleccionar entre reclamo o queja -->
+<label for="tipo">
+                        Tipo:
+                    </label>
+<select id="tipo" name="tipo">
+<option>
+                            Reclamo
+                        </option>
+<option>
+                            Queja
+                        </option>
+</select>
+<!-- Área para describir el problema -->
+<label for="detalle">
+                        Detalle:
+                    </label>
+<textarea id="detalle" name="detalle" required="" rows="6"></textarea>
+<!-- Botón para registrar el reclamo -->
+<input type="submit" value="Registrar Reclamo"/>
+</form>
+<div class="sw-note" hidden="" id="resultadoReclamo"></div>
+</section>
+</main>
+<!-- =====================================================
+             PIE DE PÁGINA
+             Contiene información final del sitio
+             ===================================================== -->
+<footer>
+<p>
+                SafeWork Perú - Atención al Cliente
+            </p>
+<p>
+                Seguridad, prevención y capacitación.
+            </p>
+<p>
+                © 2026 Todos los derechos reservados.
+            </p>
+</footer>
+<script src="Js/proyecto.js"></script>
+<script defer="" src="Js/avance03.js"></script></body>
+</html>

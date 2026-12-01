@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<title>Preguntas frecuentes | SafeWork Perú</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Preguntas frecuentes sobre productos, cotizaciones, capacitaciones y reclamos de SafeWork Perú" name="description"/>
+<link href="Css/estilosprincipal.css" rel="stylesheet"/>
+<link href="Css/avance02.css" rel="stylesheet"/>
+<link href="Css/avance03.css" rel="stylesheet"/></head>
+<body>
+<header>
+<div class="contenedor">
+<img alt="Logo Safework Peru" height="auto" src="Imagenes/Logoprincipal.png" width="60"/>
+<h1>Safework Peru</h1>
+<nav>
+<ul>
+<li><a href="principal.html">Inicio</a></li>
+<li><a href="productos.html">Productos</a></li>
+<li><a href="capacitaciones.html">Capacitaciones</a></li>
+<li><a href="clientes.html">Clientes</a></li>
+<li><a href="cotizar.html">Cotizar</a></li>
+<li><a href="contacto.html">Contactanos</a></li>
+<li><a href="AcercadeNosotros.html">Acerca de Nosotros</a></li>
+<li><a href="andamios.html">Andamios</a></li>
+<li><a href="proteccion-caidas.html">Protección de caídas</a></li>
+<li><a href="extintores.html">Extintores</a></li>
+<li><a href="trajes-especializados.html">Trajes especializados</a></li>
+<li><a class="activo" href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+<li><a href="blog-seguridad.html">Blog</a></li><li><a href="guia-epp.html">Guía EPP</a></li></ul>
+</nav>
+</div>
+</header>
+<main>
+<section class="sw-banner">
+<h2>Preguntas frecuentes</h2>
+<p>Resuelve tus dudas sobre productos, cotizaciones, capacitaciones y reclamos.</p>
+</section>
+<section class="sw-section faq">
+<div class="faq-herramientas">
+<div class="sw-campo">
+<label for="buscarFaq">Buscar una pregunta</label>
+<input id="buscarFaq" placeholder="Ej.: cotización, extintor, curso..." type="search"/>
+</div>
+<div class="sw-campo">
+<label for="categoriaFaq">Categoría</label>
+<select id="categoriaFaq">
+<option value="Todas">Todas las categorías</option>
+<option value="Productos">Productos</option>
+<option value="Pedidos">Pedidos y cotizaciones</option>
+<option value="Capacitaciones">Capacitaciones</option>
+<option value="Normativa">Normativa y reclamos</option>
+</select>
+</div>
+</div>
+<p class="faq-descripcion" id="descCategoria"></p>
+<div class="faq-barra">
+<span id="conteoFaq"></span>
+<span>
+<button class="faq-link" id="btnAbrirTodas" type="button">Expandir todas</button>
+<button class="faq-link" id="btnCerrarTodas" type="button">Contraer todas</button>
+</span>
+</div>
+<div id="listaFaq">
+<details class="faq-item" data-cat="Productos">
+<summary class="faq-pregunta">¿Qué es un EPP?</summary>
+<div class="faq-respuesta">Es un Equipo de Protección Personal: ropa o dispositivos que protegen al trabajador de los riesgos de su labor, como cascos, guantes, arneses, protección visual y auditiva.</div>
+</details>
+<details class="faq-item" data-cat="Productos">
+<summary class="faq-pregunta">¿Cómo elijo el EPP adecuado?</summary>
+<div class="faq-respuesta">Depende del riesgo de tu puesto de trabajo. Puedes usar la herramienta «¿Qué EPP necesito?» de la página de <a href="principal.html">Inicio</a> o consultar con un asesor desde <a href="cotizar.html">Cotizar</a>.</div>
+</details>
+<details class="faq-item" data-cat="Productos">
+<summary class="faq-pregunta">¿Los extintores PQS y CO2 son lo mismo?</summary>
+<div class="faq-respuesta">No. El PQS (polvo químico seco) se usa en varios tipos de fuego; el CO2 no deja residuos y es adecuado para equipos eléctricos y líquidos inflamables. Revisa la página de <a href="extintores.html">Extintores</a> para más detalle.</div>
+</details>
+<details class="faq-item" data-cat="Pedidos">
+<summary class="faq-pregunta">¿Cómo solicito una cotización?</summary>
+<div class="faq-respuesta">Entra a la página <a href="cotizar.html">Cotizar</a>, completa tus datos, elige el producto o servicio y la cantidad. El sistema te muestra un resumen de tu solicitud.</div>
+</details>
+<details class="faq-item" data-cat="Pedidos">
+<summary class="faq-pregunta">¿Los precios incluyen IGV?</summary>
+<div class="faq-respuesta">Las calculadoras del sitio muestran el subtotal y el IGV (18 %) por separado, y luego el total.</div>
+</details>
+<details class="faq-item" data-cat="Pedidos">
+<summary class="faq-pregunta">¿Hasta cuándo es la campaña del mes?</summary>
+<div class="faq-respuesta">La campaña de 15 % de descuento está vigente hasta el 12/12/2026. En <a href="principal.html">Inicio</a> puedes ver el contador y calcular tu descuento.</div>
+</details>
+<details class="faq-item" data-cat="Capacitaciones">
+<summary class="faq-pregunta">¿Las capacitaciones tienen costo?</summary>
+<div class="faq-respuesta">La inscripción desde nuestro sitio es gratuita. Solo debes completar el formulario de <a href="capacitaciones.html">Capacitaciones</a>.</div>
+</details>
+<details class="faq-item" data-cat="Capacitaciones">
+<summary class="faq-pregunta">¿Qué cursos puedo tomar?</summary>
+<div class="faq-respuesta">Seguridad Industrial, Seguridad de Andamios, Seguridad de Caídas, Uso de Extintores, Seguridad Eléctrica, Primeros Auxilios, Uso de EPP y Ergonomía Laboral.</div>
+</details>
+<details class="faq-item" data-cat="Capacitaciones">
+<summary class="faq-pregunta">¿Puedo inscribirme en más de un curso?</summary>
+<div class="faq-respuesta">Sí. Puedes inscribirte en varios cursos con el mismo correo, pero no repetir el mismo curso.</div>
+</details>
+<details class="faq-item" data-cat="Normativa">
+<summary class="faq-pregunta">¿Dónde encuentro las normas técnicas peruanas?</summary>
+<div class="faq-respuesta">En la página de <a href="principal.html">Inicio</a>, en «Enlaces de interés», hay un enlace a las normas técnicas promovidas por INACAL para seguridad y salud en el trabajo.</div>
+</details>
+<details class="faq-item" data-cat="Normativa">
+<summary class="faq-pregunta">¿Cómo presento un reclamo?</summary>
+<div class="faq-respuesta">Entra a <a href="contacto.html">Contactanos</a> y completa el formulario de reclamos con tu DNI y el detalle de lo ocurrido.</div>
+</details>
+</div>
+<p class="sw-note" hidden="" id="sinResultados">No encontramos preguntas con esa búsqueda. Prueba con otra palabra o escríbenos desde Contacto.</p>
+<div class="faq-ayuda">
+<p>¿No encontraste lo que buscabas?</p>
+<button class="sw-button" id="btnAyuda" type="button">Necesito más ayuda</button>
+</div>
+</section>
+</main>
+<footer>
+<div class="footer">
+<p>© <span id="anio">2026</span> <strong>Safework Peru</strong> -Derechos reservados a la empresa</p>
+<p>Curso: Taller de programacion | Avance de proyecto final</p>
+<p>Docente: MBA Mg. Ing. Rene Alonso Nieto Valencia</p>
+</div>
+</footer>
+<script src="Js/comun.js"></script>
+<script defer="" src="Js/avance03.js"></script></body>
+</html>
