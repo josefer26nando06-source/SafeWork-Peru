@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html lang="es">
+<head>
+<title>Productos - SafeWorkPeru</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="Css/estilosproductos.css" rel="stylesheet"/>
+<link href="Css/avance02.css" rel="stylesheet"/><link href="Css/avance03.css" rel="stylesheet"/></head>
+<body>
+<header>
+<div class="contenedor">
+<img alt="Logo Safework Peru" height="auto" src="Imagenes/Logoprincipal.png" width="60px"/>
+<h1>Safework Peru</h1>
+</div>
+<nav>
+<ul>
+<li><a href="principal.html">Inicio</a></li>
+<li><a class="activo" href="productos.html">Productos</a></li>
+<li><a href="capacitaciones.html">Capacitaciones</a></li>
+<li><a href="clientes.html">Clientes</a></li>
+<li><a href="cotizar.html">Cotizar</a></li>
+<li><a href="contacto.html">Contactanos</a></li>
+<li><a href="AcercadeNosotros.html">Acerca de Nosotros</a></li>
+<li><a href="andamios.html">Andamios</a></li><li><a href="proteccion-caidas.html">Protección de caídas</a></li><li><a href="extintores.html">Extintores</a></li><li><a href="trajes-especializados.html">Trajes especializados</a></li><li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li><li><a href="blog-seguridad.html">Blog</a></li><li><a href="guia-epp.html">Guía EPP</a></li><li><a href="gestion-productos.html">Gestión de productos</a></li></ul>
+</nav>
+</header>
+<main>
+<section class="bienvenida">
+<h2>Catalogo de Equipos de Proteccion Personal (EPP)</h2>
+<p>Equipos certificados bajo normas tecnicas peruanas, calidad garantizada.</p>
+</section>
+<div class="alerta">
+<marquee behavior="scroll" direction="left">
+<strong>¡Promocion!</strong> Compra 10 cascos y lleva 1 extintor PQS gratis...!
+                </marquee>
+</div>
+<section class="productos">
+<h3>Listado de Productos</h3>
+<p>Catálogo integrado con <a href="gestion-productos.html">Gestión de productos</a>. Precios y existencias demostrativos.</p>
+<div class="sw-tabla-responsive"><table class="tablaproductos">
+<tr>
+<th>Producto</th>
+<th>Descripcion</th>
+<th>Presentacion</th>
+<th>Precio Unitario</th>
+</tr>
+<tr>
+<td>Casco de seguridad</td>
+<td>Casco dielesctrico con ajuste de ratchet y suspencion textil.</td>
+<td>Unidad</td>
+<td>S/ 25.00</td>
+</tr>
+<tr>
+<td>Extintor PQS 6kg</td>
+<td>Polvo quimico seco ABC, presion permanente, para fuegos A, B y C.</td>
+<td>Unidad</td>
+<td>S/ 120.00</td>
+</tr>
+<tr>
+<td>Extintor CO2 5kg</td>
+<td>Dioxido de carbono para fuegos de equipos electricos (clase C).</td>
+<td>Unidad</td>
+<td>S/ 185.00</td>
+</tr>
+<tr>
+<td>Traje especializado</td>
+<td>Traje de trabajo resistente a llamas y salpicaduras quimicas.</td>
+<td>Unidad</td>
+<td>S/ 350.00</td>
+</tr>
+<tr>
+<td>Arnés de seguridad</td>
+<td>Arnés anticaidas con doble linea de vida y ganchos de acero.</td>
+<td>Unidad</td>
+<td>S/ 95.00</td>
+</tr>
+<tr>
+<td>Proteccion visual</td>
+<td>Lentes de seguridad con antiempañante y proteccion UV.</td>
+<td>Unidad</td>
+<td>S/ 15.00</td>
+</tr>
+<tr>
+<td>Proteccion auditiva</td>
+<td>Orejeras con reduccion de ruido hasta 32 dB.</td>
+<td>Unidad</td>
+<td>S/ 45.00</td>
+</tr>
+<tr>
+<td>Kit de bloqueo LOTO</td>
+<td>Sistema de candados y etiquetas para bloqueo y etiquetado.</td>
+<td>Caja x 10 pzas</td>
+<td>S/ 210.00</td>
+</tr>
+</table></div>
+</section>
+<section class="productos">
+<h3>Calcula tu pedido</h3>
+<p><button class="sw-button" id="btnOrdenar" type="button">Ordenar por precio: menor a mayor</button></p>
+<p><select id="pedidoProducto"><option value="">Seleccione un producto</option></select>
+<input id="pedidoCantidad" min="1" type="number" value="1"/>
+<button class="sw-button" id="btnPedido" type="button">Calcular</button></p>
+<div class="sw-note" hidden="" id="pedidoResultado"></div>
+</section>
+<section class="nota">
+<h3>¿Como cotizar?</h3>
+<p>Dirigete a la seccion <a href="cotizar.html">Cotizar</a> y registra los productos que necesitas.</p>
+</section>
+</main>
+<footer>
+<div class="footer">
+<p>© 2026 <strong>Safework Peru</strong> - Derechos reservados a la empresa</p>
+<p>Curso: Taller de programacion | Avance de proyecto final</p>
+<p>Docente: ING. Rene Also Nieto Valencia</p>
+</div>
+</footer>
+<script src="Js/inventario.js"></script>
+<script src="Js/proyecto.js"></script>
+<script defer="" src="Js/avance03.js"></script></body>
+</html>
