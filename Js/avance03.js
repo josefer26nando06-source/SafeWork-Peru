@@ -1,24 +1,33 @@
+// Inciso m: Función de ejecución inmediata que encapsula el código.
 (function () {
     'use strict';
 
-    // Arreglo de objetos que almacena los productos y sus precios.
+    // Inciso l: Arreglo unidimensional de objetos.
+    // HTML: principal.html y capacitaciones.html.
+    // Almacena los productos, identificadores y precios referenciales.
     const productos = [
         {id: 'casco', nombre: 'Casco de seguridad', precio: 35},
         {id: 'arnes', nombre: 'Arnés de protección', precio: 120},
         {id: 'chaleco', nombre: 'Chaleco reflectante', precio: 25}
     ];
 
-    // Arreglo bidimensional que relaciona productos con categorías.
+    // Inciso l: Arreglo bidimensional.
+    // HTML: principal.html y capacitaciones.html.
+    // Relaciona cada producto con su categoría de protección.
     const tablaCategorias = [
         ['casco', 'Cabeza'],
         ['arnes', 'Alturas'],
         ['chaleco', 'Visibilidad']
     ];
 
-    // Constante que almacena el porcentaje del IGV.
+    // Inciso l: Constante de tipo numérico.
+    // HTML: principal.html y capacitaciones.html.
+    // Almacena el porcentaje del IGV.
     const IGV_DEMO = 0.18;
 
-    // Función de búsqueda de productos mediante un ciclo for.
+    // Inciso m: Función con estructura repetitiva for...of.
+    // HTML: principal.html y capacitaciones.html.
+    // Busca un producto mediante su identificador.
     function encontrarProducto(id) {
         for (const p of productos) {
             if (p.id === id)
@@ -27,8 +36,12 @@
         return null;
     }
 
-    // Función que busca la categoría mediante un ciclo while.
+    // Inciso m: Función con estructura repetitiva while.
+    // HTML: principal.html y capacitaciones.html.
+    // Recorre el arreglo bidimensional para encontrar la categoría.
     function categoria(id) {
+
+        // Inciso l: Declaración de una variable numérica.
         let i = 0;
 
         while (i < tablaCategorias.length) {
@@ -40,7 +53,8 @@
         return 'General';
     }
 
-    // Estructura condicional if, else if y else.
+    // Inciso m: Estructura de decisión if, else if y else.
+    // HTML: principal.html y capacitaciones.html.
     // Clasifica el pedido según la cantidad de productos.
     function clasificar(n) {
         if (n === 1)
@@ -51,29 +65,35 @@
             return 'Pedido mayor';
     }
 
-    // Función que calcula el presupuesto de los equipos.
+    // Inciso m: Función y estructura secuencial.
+    // HTML: principal.html y capacitaciones.html.
+    // Procesa los datos y calcula el presupuesto referencial.
     function calcular() {
 
-        // Entrada de datos mediante el DOM.
+        // Incisos l y n: Entrada de datos mediante el DOM.
+        // Convierte la cantidad ingresada a tipo numérico.
         const cantidad = Number(document.getElementById('cantidadDemo').value);
         const producto = encontrarProducto(document.getElementById('tipoDemo').value);
         const salida = document.getElementById('salidaDemo');
 
-        // Operadores lógicos y relacionales para validar los datos.
+        // Incisos l y m: Operadores lógicos y relacionales.
+        // Valida que la cantidad sea un número entero entre 1 y 100.
         if (!Number.isInteger(cantidad) || cantidad < 1 || cantidad > 100 || !producto) {
             salida.textContent = 'Ingresa una cantidad entera de 1 a 100.';
             return;
         }
 
-        // Operadores aritméticos para calcular el presupuesto.
+        // Inciso l: Variables numéricas y operadores aritméticos.
+        // Calcula el subtotal, impuesto y total del presupuesto.
         let subtotal = producto.precio * cantidad,
             impuesto = subtotal * IGV_DEMO,
             total = subtotal + impuesto;
 
-        // Variable de tipo cadena de texto.
+        // Inciso l: Variable de tipo cadena de texto.
         let mensaje = '';
 
-        // Estructura switch para seleccionar una recomendación.
+        // Inciso m: Estructura de decisión switch-case.
+        // Selecciona una recomendación según el producto elegido.
         switch (producto.id) {
             case 'casco':
                 mensaje = 'Revisa la certificación y el ajuste.';
@@ -87,7 +107,8 @@
                 mensaje = 'Verifica que sea adecuado a la tarea.';
         }
 
-        // Arreglo bidimensional con los resultados del presupuesto.
+        // Inciso l: Arreglo bidimensional.
+        // Almacena los resultados obtenidos durante el cálculo.
         const detalle = [
             ['Producto', producto.nombre],
             ['Categoría', categoria(producto.id)],
@@ -98,82 +119,97 @@
             ['Recomendación', mensaje]
         ];
 
-        // Limpia los resultados anteriores del elemento HTML.
+        // Inciso n: Manipulación del DOM.
+        // Elimina los resultados anteriores.
         salida.replaceChildren();
 
-        // Ciclo forEach para recorrer y mostrar los resultados.
+        // Inciso m: Método repetitivo forEach.
+        // Recorre cada fila del arreglo bidimensional.
         detalle.forEach(function (fila) {
 
-            // Creación dinámica de elementos HTML mediante el DOM.
+            // Inciso n: Creación dinámica de elementos HTML.
             const p = document.createElement('p');
             const b = document.createElement('strong');
 
+            // Inciso l: Concatenación de cadenas de texto.
             b.textContent = fila[0] + ': ';
 
+            // Inciso n: Inserción de elementos mediante el DOM.
+            // Visualiza los resultados del presupuesto en el navegador.
             p.append(b, document.createTextNode(fila[1]));
             salida.append(p);
         });
     }
 
-    // Función que crea una ventana emergente personalizada.
+    // Inciso o: Ventana flotante mediante HTML, CSS y JavaScript.
+    // HTML: principal.html y capacitaciones.html.
+    // Muestra una ventana de ayuda para el cálculo del presupuesto.
     function ventana(titulo, contenido) {
 
-        // Creación del fondo de la ventana emergente.
+        // Inciso n: Creación del fondo mediante el DOM.
         const fondo = document.createElement('div');
         fondo.className = 'avance03-modal';
         fondo.setAttribute('role', 'presentation');
 
-        // Creación del panel principal de la ventana.
+        // Inciso o: Configuración del panel de la ventana flotante.
         const panel = document.createElement('section');
         panel.className = 'avance03-dialogo';
         panel.setAttribute('role', 'dialog');
         panel.setAttribute('aria-modal', 'true');
         panel.setAttribute('aria-label', titulo);
 
-        // Creación del título y contenido de la ventana.
+        // Inciso n: Creación de etiquetas HTML y contenido.
         const h = document.createElement('h2');
         h.textContent = titulo;
 
         const p = document.createElement('p');
         p.textContent = contenido;
 
-        // Creación del botón para cerrar la ventana.
+        // Inciso o: Creación del botón para cerrar la ventana.
         const cerrar = document.createElement('button');
         cerrar.type = 'button';
         cerrar.textContent = 'Cerrar';
 
-        // Evento click que elimina la ventana emergente.
+        // Incisos m y o: Evento click y función flecha.
+        // Elimina la ventana emergente al pulsar el botón.
         cerrar.addEventListener('click', () => fondo.remove());
 
-        // Inserción de los elementos creados en el documento HTML.
+        // Inciso n: Manipulación y organización del DOM.
+        // Inserta la ventana flotante en el cuerpo de la página.
         panel.append(h, p, cerrar);
         fondo.append(panel);
         document.body.append(fondo);
 
         cerrar.focus();
 
-        // Evento que cierra la ventana al pulsar fuera del panel.
+        // Incisos m y o: Evento click con estructura condicional.
+        // Cierra la ventana al pulsar fuera del panel.
         fondo.addEventListener('click', e => {
             if (e.target === fondo)
                 fondo.remove();
         });
 
-        // Evento de teclado para cerrar mediante la tecla Escape.
+        // Inciso o: Control de la ventana mediante el teclado.
+        // Permite cerrar la ventana con la tecla Escape.
         fondo.addEventListener('keydown', e => {
             if (e.key === 'Escape')
                 fondo.remove();
         });
     }
 
-    // Función que muestra recomendaciones de seguridad industrial.
+    // Inciso m: Función de consulta y recomendación.
+    // HTML: blog-seguridad.html y guia-epp.html.
+    // Muestra recomendaciones según el tema seleccionado.
     function recomendacion() {
 
-        // Obtiene el tema seleccionado por el usuario.
+        // Inciso n: Obtención del valor de un selector HTML.
         const id = document.getElementById('temaConsulta').value;
 
+        // Inciso l: Variable de tipo cadena de texto.
         let respuesta = '';
 
-        // Estructura switch para determinar la recomendación.
+        // Inciso m: Estructura de decisión switch-case.
+        // Selecciona la recomendación de seguridad industrial.
         switch (id) {
             case 'cabeza':
                 respuesta = 'Selecciona el casco según los riesgos identificados.';
@@ -187,38 +223,50 @@
                 respuesta = 'Conoce las rutas de evacuación y los procedimientos del centro de trabajo.';
         }
 
-        // Salida de información mediante el DOM.
+        // Inciso n: Salida de información mediante el DOM.
         document.getElementById('resultadoTema').textContent = respuesta;
     }
 
-    // Función que implementa el menú responsivo.
+    // Inciso o: Barra de navegación y menú responsivo.
+    // HTML: páginas que importan avance03.js y contienen header nav.
+    // Principal, Productos, Capacitaciones, Clientes, Cotizar,
+    // Contacto, Acerca de Nosotros, Andamios, Protección de caídas,
+    // Extintores, Trajes especializados, Preguntas frecuentes,
+    // Blog, Guía EPP y Gestión de productos.
+    // Crea el menú móvil cuando todavía no existe.
     function iniciarMenuMovil() {
 
-        // Selección del menú de navegación mediante querySelector.
+        // Inciso n: Selección de elementos mediante querySelector.
         const nav = document.querySelector('header nav');
 
-        // Validación para evitar la creación de menús duplicados.
+        // Incisos l y m: Operadores lógicos y estructura condicional.
+        // Verifica que exista el menú y evita crear botones duplicados.
         if (!nav || !nav.parentNode || document.querySelector('header .menu-btn'))
             return;
 
+        // Inciso n: Propiedad de navegación parentNode.
+        // Obtiene el elemento padre del menú.
         const contenedor = nav.parentNode;
 
-        // Creación dinámica del botón del menú móvil.
+        // Inciso n: Creación dinámica de elementos HTML.
         const boton = document.createElement('button');
 
+        // Inciso o: Configuración del botón del menú responsivo.
         boton.type = 'button';
         boton.className = 'menu-btn';
         boton.textContent = '☰';
 
-        // Atributos de accesibilidad del botón.
+        // Inciso o: Atributos de accesibilidad del menú.
         boton.setAttribute('aria-label', 'Abrir menú');
         boton.setAttribute('aria-expanded', 'false');
 
-        // Inserta el botón antes del menú de navegación.
+        // Inciso n: Inserción de elementos mediante insertBefore.
         contenedor.insertBefore(boton, nav);
 
-        // Función que cierra el menú móvil.
+        // Incisos m y o: Función que cierra el menú responsivo.
         function cerrar() {
+
+            // Inciso n: Manipulación de clases CSS mediante classList.
             nav.classList.remove('abierto');
 
             boton.textContent = '☰';
@@ -226,50 +274,63 @@
             boton.setAttribute('aria-label', 'Abrir menú');
         }
 
-        // Evento click para abrir y cerrar el menú.
+        // Inciso o: Evento click para abrir y cerrar el menú.
         boton.addEventListener('click', function () {
+
+            // Inciso l: Constante con valor booleano.
             const abierto = nav.classList.toggle('abierto');
 
-            // Operador ternario para cambiar el icono del botón.
+            // Inciso l: Operador ternario.
+            // Cambia el icono y los atributos según el estado del menú.
             boton.textContent = abierto ? '✕' : '☰';
             boton.setAttribute('aria-expanded', String(abierto));
             boton.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
         });
 
-        // Cierra el menú al seleccionar un enlace.
+        // Incisos n y o: Evento de navegación mediante enlaces.
+        // Cierra el menú cuando se selecciona una página.
         nav.addEventListener('click', function (e) {
             if (e.target.closest('a'))
                 cerrar();
         });
 
-        // Cierra el menú mediante la tecla Escape.
+        // Inciso o: Evento de teclado para cerrar el menú.
         document.addEventListener('keydown', function (e) {
             if (e.key === 'Escape')
                 cerrar();
         });
 
-        // Evento resize para adaptar el menú al tamaño de pantalla.
+        // Incisos n y o: Propiedad de navegación window.innerWidth.
+        // Adapta el comportamiento del menú al ancho de la ventana.
         window.addEventListener('resize', function () {
             if (window.innerWidth > 900)
                 cerrar();
         });
     }
 
-    // Función que consulta las propiedades del navegador.
+    // Inciso n: DOM y propiedades de navegación.
+    // HTML: principal.html y capacitaciones.html.
+    // Permite consultar información de la página y del navegador.
     function iniciarDatosNavegador() {
 
-        // Selección de elementos HTML mediante sus identificadores.
+        // Inciso n: Selección de elementos mediante getElementById.
         const boton = document.getElementById('verNavegador');
         const salida = document.getElementById('datosNavegador');
 
-        // Verifica que los elementos existan en la página.
+        // Incisos l y m: Operadores lógicos y estructura condicional.
+        // Comprueba que los elementos existan en el documento HTML.
         if (!boton || !salida)
             return;
 
-        // Evento que muestra la información del navegador.
+        // Inciso m: Evento click y función anónima.
         boton.addEventListener('click', function () {
 
-            // Arreglo bidimensional con propiedades de navegación.
+            // Inciso l: Arreglo bidimensional.
+            // Inciso n: Propiedades del documento y navegador.
+            // document.title: obtiene el título de la página.
+            // window.location.pathname: obtiene la ruta actual.
+            // navigator.language: obtiene el idioma del navegador.
+            // window.innerWidth: obtiene el ancho de la ventana.
             const datos = [
                 ['Página', document.title],
                 ['Ruta', window.location.pathname.split('/').pop() || 'principal.html'],
@@ -277,36 +338,47 @@
                 ['Ancho de ventana', String(window.innerWidth) + ' px']
             ];
 
-            // Limpia la información mostrada anteriormente.
+            // Inciso n: Limpieza de elementos anteriores del DOM.
             salida.replaceChildren();
 
-            // Ciclo forEach para mostrar los datos del navegador.
+            // Inciso m: Método repetitivo forEach.
+            // Recorre el arreglo con la información del navegador.
             datos.forEach(function (fila) {
+
+                // Inciso n: Creación dinámica de etiquetas HTML.
                 const p = document.createElement('p');
                 const b = document.createElement('strong');
 
                 b.textContent = fila[0] + ': ';
 
+                // Inciso n: Inserción y visualización de resultados.
                 p.append(b, document.createTextNode(fila[1]));
                 salida.append(p);
             });
         });
     }
 
-    // Evento que ejecuta las funciones cuando el DOM está cargado.
+    // Incisos k, m y n: Integración del JavaScript externo con HTML.
+    // Ejecuta las funciones cuando el documento HTML ha sido cargado.
     document.addEventListener('DOMContentLoaded', function () {
 
-        // Inicialización del menú y propiedades del navegador.
+        // Inciso o: Inicialización del menú responsivo.
+        // HTML: páginas compatibles que importan avance03.js.
         iniciarMenuMovil();
+
+        // Inciso n: Inicialización de las propiedades de navegación.
+        // HTML: principal.html y capacitaciones.html.
         iniciarDatosNavegador();
 
-        // Evento del botón para calcular el presupuesto.
+        // Incisos m y n: Evento del botón Calcular presupuesto.
+        // HTML: principal.html y capacitaciones.html.
         const calcularBtn = document.getElementById('calcularDemo');
 
         if (calcularBtn)
             calcularBtn.addEventListener('click', calcular);
 
-        // Evento del botón para mostrar la ventana de ayuda.
+        // Inciso o: Evento para abrir la ventana flotante de ayuda.
+        // HTML: principal.html y capacitaciones.html.
         const ayuda = document.getElementById('ayudaDemo');
 
         if (ayuda)
@@ -315,7 +387,8 @@
                 'Los precios son demostrativos, no constituyen una cotización comercial.'
             ));
 
-        // Evento del botón para consultar recomendaciones.
+        // Incisos m y n: Evento para consultar recomendaciones.
+        // HTML: blog-seguridad.html y guia-epp.html.
         const tema = document.getElementById('consultarTema');
 
         if (tema)
