@@ -1,11 +1,11 @@
-/*
-Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
-Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
-*/
-/* 
+
     Created on : 5 set. 2026, 13:21:39
     Author     : USER
 */
+
+/* Inciso g: Archivo CSS externo - capacitaciones.html. */
+
+/* Incisos e y g: Selector universal y tipografía. */
 * {
     margin: 0;
     padding: 0;
@@ -19,6 +19,7 @@ body {
     overflow-x: hidden;
 }
 
+/* Incisos d e i: Contenido multimedia responsivo. */
 img,
 video,
 iframe {
@@ -27,6 +28,7 @@ iframe {
     display: block;
 }
 
+/* Incisos c y j: Encabezado mediante Flexbox. */
 header {
     background-color: #1a1a1a;
     color: white;
@@ -43,6 +45,7 @@ header .contenedor {
     gap: 15px;
 }
 
+/* Inciso g: Personalización del logo y tipografía. */
 header .contenedor img {
     max-width: 60px;
     height: auto;
@@ -54,6 +57,7 @@ header .contenedor h1 {
     color: #ffffff;
 }
 
+/* Inciso j: Menú de navegación mediante Flexbox. */
 nav ul {
     list-style: none;
     display: flex;
@@ -63,6 +67,7 @@ nav ul {
     padding: 0;
 }
 
+/* Inciso h: Transiciones CSS en los enlaces. */
 nav ul li a {
     color: #ffffff;
     text-decoration: none;
@@ -74,12 +79,13 @@ nav ul li a {
     transition: color 0.3s ease, border-color 0.3s ease;
 }
 
-nav ul li a:hover, 
+nav ul li a:hover,
 nav ul li a.activo {
     color: #00cc44;
     border-bottom: 3px solid #00cc44;
 }
 
+/* Incisos c y e: Personalización del contenido principal. */
 main {
     padding: 30px 5%;
 }
@@ -115,6 +121,7 @@ main {
     color: #555;
 }
 
+/* Inciso j: Grid Layout para los videos de capacitación. */
 .menu1 ul {
     list-style: none;
     display: grid;
@@ -122,6 +129,7 @@ main {
     gap: 25px;
 }
 
+/* Inciso h: Transiciones y transformaciones de tarjetas. */
 .menu1 ul li {
     background-color: white;
     border: 1px solid #e0e0e0;
@@ -137,6 +145,7 @@ main {
     box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
 }
 
+/* Incisos d e i: Personalización de videos responsivos. */
 .video1 {
     width: 100%;
     border-radius: 6px;
@@ -152,6 +161,7 @@ main {
     display: block;
 }
 
+/* Inciso g: Personalización de tipografía. */
 .menu1 ul li p {
     margin-top: 12px;
     font-size: 15px;
@@ -159,6 +169,7 @@ main {
     line-height: 1.4;
 }
 
+/* Incisos d y e: Diseño del formulario de inscripción. */
 .formulario {
     margin-top: 40px;
 }
@@ -182,6 +193,7 @@ legend {
     font-weight: bold;
 }
 
+/* Inciso j: Flexbox para los campos del formulario. */
 fieldset p {
     display: flex;
     flex-direction: column;
@@ -189,7 +201,8 @@ fieldset p {
     margin-bottom: 15px;
 }
 
-fieldset p input, 
+/* Incisos d y e: Personalización de campos y selectores. */
+fieldset p input,
 fieldset p select {
     padding: 10px;
     border: 1px solid #ccc;
@@ -198,13 +211,14 @@ fieldset p select {
     width: 100%;
 }
 
-fieldset p input:focus, 
+fieldset p input:focus,
 fieldset p select:focus {
     outline: none;
     border-color: #00cc44;
     box-shadow: 0 0 5px rgba(0, 204, 68, 0.3);
 }
 
+/* Inciso h: Transición CSS del botón de inscripción. */
 fieldset button {
     background-color: #1a1a1a;
     color: white;
@@ -222,6 +236,7 @@ fieldset button:hover {
     color: white;
 }
 
+/* Incisos c y e: Personalización del pie de página. */
 footer {
     background-color: #1a1a1a;
     color: #bbb;
@@ -240,6 +255,7 @@ footer p {
     margin-bottom: 5px;
 }
 
+/* Incisos i y j: Media queries y Grid Layout. */
 @media (max-width: 1024px) {
     .menu1 ul {
         grid-template-columns: repeat(2, 1fr);
@@ -247,23 +263,25 @@ footer p {
     }
 }
 
+/* Incisos i y j: Diseño responsivo mediante Flexbox. */
 @media (max-width: 768px) {
     header {
         flex-direction: column;
         gap: 15px;
         text-align: center;
     }
-    
+
     nav ul {
         justify-content: center;
     }
 }
 
+/* Incisos i y j: Diseño responsivo para celulares. */
 @media (max-width: 600px) {
     .menu1 ul {
         grid-template-columns: 1fr;
     }
-    
+
     .bienvenido h2 {
         font-size: 22px;
     }
