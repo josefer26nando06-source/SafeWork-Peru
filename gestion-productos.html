@@ -1,58 +1,243 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="description" content="Módulo demostrativo de gestión de inventario SafeWork Perú"/>
-<title>Gestión de productos - SafeWork Perú</title>
-<link rel="stylesheet" href="Css/estilosproductos.css"/>
-<link rel="stylesheet" href="Css/avance02.css"/>
-<link rel="stylesheet" href="Css/avance03.css"/>
-<link rel="stylesheet" href="Css/avance04.css"/>
-</head><body>
-<header>
-<div class="contenedor">
-<img alt="Logo Safework Peru" height="auto" src="Imagenes/Logoprincipal.png" width="60px"/>
-<h1>Safework Peru</h1>
-</div>
-<nav>
-<ul>
-<li><a href="principal.html">Inicio</a></li>
-<li><a href="productos.html">Productos</a></li>
-<li><a href="capacitaciones.html">Capacitaciones</a></li>
-<li><a href="clientes.html">Clientes</a></li>
-<li><a href="cotizar.html">Cotizar</a></li>
-<li><a href="contacto.html">Contactanos</a></li>
-<li><a href="AcercadeNosotros.html">Acerca de Nosotros</a></li>
-<li><a href="andamios.html">Andamios</a></li><li><a href="proteccion-caidas.html">Protección de caídas</a></li><li><a href="extintores.html">Extintores</a></li><li><a href="trajes-especializados.html">Trajes especializados</a></li><li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li><li><a href="blog-seguridad.html">Blog</a></li><li><a href="guia-epp.html">Guía EPP</a></li><li><a class="activo" aria-current="page" href="gestion-productos.html">Gestión de productos</a></li></ul>
-</nav>
-</header>
-<main class="gestion04">
-<section class="gestion-hero"><p class="gestion-etiqueta">SAFEWORK PERÚ / INVENTARIO</p><h2>Gestión de productos</h2><p>Registra, consulta y actualiza el catálogo de equipos de protección personal.</p><p class="gestion-aviso">Demostración académica: las existencias son simuladas y los cambios se guardan en este navegador, no en un servidor. No ingreses datos personales.</p><a href="productos.html">Ver catálogo público →</a></section>
-<section class="gestion-resumen" aria-label="Resumen de inventario">
-<article><h3>Productos registrados</h3><strong id="totalProductos">0</strong></article>
-<article><h3>Unidades disponibles</h3><strong id="totalUnidades">0</strong></article>
-<article><h3>Valor de inventario (sin IGV)</h3><strong id="valorInventario">S/ 0.00</strong></article>
-</section>
-<section class="gestion-panel"><h3 id="tituloFormulario">Registrar producto</h3>
-<form id="formInventario" class="gestion-form">
-<label>Código<input id="codigoProducto" required maxlength="15" pattern="[A-Za-z0-9\-]+" placeholder="P009"/></label>
-<label>Nombre<input id="nombreProducto" required maxlength="80" placeholder="Guantes de seguridad"/></label>
-<label>Presentación<input id="presentacionProducto" required maxlength="40" placeholder="Par, unidad o caja"/></label>
-<label>Precio unitario sin IGV (S/)<input id="precioProducto" required type="number" min="0.01" max="100000" step="0.01"/></label>
-<label>Stock (unidades)<input id="stockProducto" required type="number" min="0" max="100000" step="1"/></label>
-<label class="gestion-ancho">Descripción<textarea id="descripcionProducto" required maxlength="180" rows="2"></textarea></label>
-<div class="gestion-acciones gestion-ancho"><button type="submit" id="guardarProducto">Insertar producto</button><button type="button" id="cancelarEdicion" class="gestion-secundario">Limpiar / cancelar</button></div>
-</form><p id="mensajeInventario" class="gestion-mensaje" role="status" aria-live="polite"></p></section>
-<section class="gestion-panel"><h3>Listado de productos</h3>
-<div class="gestion-filtros"><label>Buscar por código, nombre o descripción<input type="search" id="buscarProducto" placeholder="Ej. casco"/></label><label>Ordenar por<select id="ordenProducto"><option value="codigo">Código</option><option value="nombre">Nombre</option><option value="precio">Precio</option><option value="stock">Stock</option></select></label><label>Dirección<select id="direccionOrden"><option value="asc">Ascendente</option><option value="desc">Descendente</option></select></label><div class="gestion-acciones"><button type="button" id="btnBuscarProducto">Buscar</button><button type="button" id="btnOrdenarProducto">Ordenar</button><button type="button" id="btnMostrarProductos" class="gestion-secundario">Mostrar todos</button></div></div>
-<p id="cantidadResultados" role="status"></p><div class="gestion-tabla" tabindex="0" aria-label="Tabla desplazable de inventario"><table><thead><tr><th>Código</th><th>Producto</th><th>Descripción</th><th>Presentación</th><th>Precio</th><th>Stock</th><th>Valor</th><th>Acciones</th></tr></thead><tbody id="tablaInventario"></tbody></table></div></section>
-</main>
-<footer>
-<div class="footer">
-<p>© 2026 <strong>Safework Peru</strong> - Derechos reservados a la empresa</p>
-<p>Curso: Taller de programacion | Avance de proyecto final</p>
-<p>Docente: ING. Rene Also Nieto Valencia</p>
-</div>
-</footer>
-<script src="Js/inventario.js"></script><script src="Js/gestion-productos.js"></script><script defer src="Js/avance03.js"></script>
-</body></html>
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <meta name="description" content="Módulo demostrativo de gestión de inventario SafeWork Perú"/>
+
+        <title>Gestión de productos - SafeWork Perú</title>
+
+        <link rel="stylesheet" href="Css/estilosproductos.css"/>
+        <link rel="stylesheet" href="Css/avance02.css"/>
+        <link rel="stylesheet" href="Css/avance03.css"/>
+        <link rel="stylesheet" href="Css/avance04.css"/>
+    </head>
+
+    <body>
+        <header>
+            <div class="contenedor">
+                <img src="Imagenes/Logoprincipal.png" alt="Logo Safework Peru"
+                     width="60" style="height: auto;">
+
+                <h1>Safework Peru</h1>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="principal.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="capacitaciones.html">Capacitaciones</a></li>
+                    <li><a href="clientes.html">Clientes</a></li>
+                    <li><a href="cotizar.html">Cotizar</a></li>
+                    <li><a href="contacto.html">Contactanos</a></li>
+                    <li><a href="AcercadeNosotros.html">Acerca de Nosotros</a></li>
+                    <li><a href="andamios.html">Andamios</a></li>
+                    <li><a href="proteccion-caidas.html">Protección de caídas</a></li>
+                    <li><a href="extintores.html">Extintores</a></li>
+                    <li><a href="trajes-especializados.html">Trajes especializados</a></li>
+                    <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+                    <li><a href="blog-seguridad.html">Blog</a></li>
+                    <li><a href="guia-epp.html">Guía EPP</a></li>
+                    <li><a class="activo" aria-current="page" href="gestion-productos.html">Gestión de productos</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="gestion04">
+            <section class="gestion-hero">
+                <p class="gestion-etiqueta">SAFEWORK PERÚ / INVENTARIO</p>
+
+                <h2>Gestión de productos</h2>
+
+                <p>
+                    Registra, consulta y actualiza el catálogo de equipos
+                    de protección personal.
+                </p>
+
+                <p class="gestion-aviso">
+                    Demostración académica: las existencias son simuladas
+                    y los cambios se guardan en este navegador, no en un
+                    servidor. No ingreses datos personales.
+                </p>
+
+                <a href="productos.html">Ver catálogo público →</a>
+            </section>
+
+            <section class="gestion-resumen" aria-label="Resumen de inventario">
+                <article>
+                    <h3>Productos registrados</h3>
+                    <strong id="totalProductos">0</strong>
+                </article>
+
+                <article>
+                    <h3>Unidades disponibles</h3>
+                    <strong id="totalUnidades">0</strong>
+                </article>
+
+                <article>
+                    <h3>Valor de inventario (sin IGV)</h3>
+                    <strong id="valorInventario">S/ 0.00</strong>
+                </article>
+            </section>
+
+            <section class="gestion-panel">
+                <h3 id="tituloFormulario">Registrar producto</h3>
+
+                <form id="formInventario" class="gestion-form">
+                    <label>
+                        Código
+                        <input id="codigoProducto"
+                               required
+                               maxlength="15"
+                               pattern="[A-Za-z0-9\-]+"
+                               placeholder="P009"/>
+                    </label>
+
+                    <label>
+                        Nombre
+                        <input id="nombreProducto"
+                               required
+                               maxlength="80"
+                               placeholder="Guantes de seguridad"/>
+                    </label>
+
+                    <label>
+                        Presentación
+                        <input id="presentacionProducto"
+                               required
+                               maxlength="40"
+                               placeholder="Par, unidad o caja"/>
+                    </label>
+
+                    <label>
+                        Precio unitario sin IGV (S/)
+                        <input id="precioProducto"
+                               required
+                               type="number"
+                               min="0.01"
+                               max="100000"
+                               step="0.01"/>
+                    </label>
+
+                    <label>
+                        Stock (unidades)
+                        <input id="stockProducto"
+                               required
+                               type="number"
+                               min="0"
+                               max="100000"
+                               step="1"/>
+                    </label>
+
+                    <label class="gestion-ancho">
+                        Descripción
+                        <textarea id="descripcionProducto"
+                                  required
+                                  maxlength="180"
+                                  rows="2"></textarea>
+                    </label>
+
+                    <div class="gestion-acciones gestion-ancho">
+                        <button type="submit" id="guardarProducto">
+                            Insertar producto
+                        </button>
+
+                        <button type="button"
+                                id="cancelarEdicion"
+                                class="gestion-secundario">
+                            Limpiar / cancelar
+                        </button>
+                    </div>
+                </form>
+
+                <p id="mensajeInventario"
+                   class="gestion-mensaje"
+                   role="status"
+                   aria-live="polite"></p>
+            </section>
+
+            <section class="gestion-panel">
+                <h3>Listado de productos</h3>
+
+                <div class="gestion-filtros">
+                    <label>
+                        Buscar por código, nombre o descripción
+                        <input type="search"
+                               id="buscarProducto"
+                               placeholder="Ej. casco"/>
+                    </label>
+
+                    <label>
+                        Ordenar por
+                        <select id="ordenProducto">
+                            <option value="codigo">Código</option>
+                            <option value="nombre">Nombre</option>
+                            <option value="precio">Precio</option>
+                            <option value="stock">Stock</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Dirección
+                        <select id="direccionOrden">
+                            <option value="asc">Ascendente</option>
+                            <option value="desc">Descendente</option>
+                        </select>
+                    </label>
+
+                    <div class="gestion-acciones">
+                        <button type="button" id="btnBuscarProducto">
+                            Buscar
+                        </button>
+
+                        <button type="button" id="btnOrdenarProducto">
+                            Ordenar
+                        </button>
+
+                        <button type="button"
+                                id="btnMostrarProductos"
+                                class="gestion-secundario">
+                            Mostrar todos
+                        </button>
+                    </div>
+                </div>
+
+                <p id="cantidadResultados" role="status"></p>
+
+                <div class="gestion-tabla"
+                     tabindex="0"
+                     aria-label="Tabla desplazable de inventario">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Producto</th>
+                                <th>Descripción</th>
+                                <th>Presentación</th>
+                                <th>Precio</th>
+                                <th>Stock</th>
+                                <th>Valor</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tablaInventario"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer">
+                <p>© 2026 <strong>Safework Peru</strong> - Derechos reservados a la empresa</p>
+                <p>Curso: Taller de programacion | Avance de proyecto final</p>
+                <p>Docente: ING. Rene Also Nieto Valencia</p>
+            </div>
+        </footer>
+
+        <script src="Js/inventario.js"></script>
+        <script src="Js/gestion-productos.js"></script>
+        <script defer src="Js/avance03.js"></script>
+    </body>
+</html>
