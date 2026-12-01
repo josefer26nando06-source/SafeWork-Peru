@@ -1,377 +1,375 @@
-/* Estilos externos extraídos de cotizar.html - Avance 02 */
+/* Inciso g: Archivo CSS externo - cotizar.html. */
 
+/* Incisos e y g: Estilos generales y tipografía. */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eeeeee;
+}
 
-        /* Estilos generales del cuerpo de la página */
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            background-color: #eeeeee;
-        }
+/* Incisos c y e: Personalización del encabezado. */
+header {
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
 
-        /* Estilos del encabezado principal */
-        header {
-            background-color: black;
-            color: white;
-            padding: 15px;
-        }
+/* Inciso g: Personalización del logotipo. */
+header img {
+    width: 55px;
+    height: auto;
+}
 
-        /* Tamaño del logotipo */
-        header img {
-            width: 55px;
-            height: auto;
-        }
+header h1 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
 
-        /* Espaciado del título principal */
-        header h1 {
-            margin-top: 15px;
-            margin-bottom: 15px;
-        }
+/* Inciso e: Personalización de enlaces. */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
 
-        /* Estilos de los enlaces del menú de navegación */
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-right: 20px;
-        }
+nav a:hover {
+    text-decoration: underline;
+}
 
-        /* Efecto al colocar el cursor sobre los enlaces */
-        nav a:hover {
-            text-decoration: underline;
-        }
+main {
+    padding-top: 20px;
+}
 
-        /* Espaciado superior del contenido principal */
-        main {
-            padding-top: 20px;
-        }
+.titulo {
+    padding: 10px 45px 25px 45px;
+}
 
-        /* Estilos de la sección que contiene el título */
-        .titulo {
-            padding: 10px 45px 25px 45px;
-        }
+.contenedor {
+    background-color: white;
+    border: 1px solid black;
+    padding: 35px 45px;
+    margin-bottom: 30px;
+}
 
-        /* Contenedor utilizado para organizar las secciones */
-        .contenedor {
-            background-color: white;
-            border: 1px solid black;
-            padding: 35px 45px;
-            margin-bottom: 30px;
-        }
+/* Incisos d y e: Personalización del formulario de cotización. */
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
 
-        /* Estilos de las etiquetas de los formularios */
-        label {
-            display: block;
-            font-weight: bold;
-            margin-top: 15px;
-            margin-bottom: 5px;
-        }
+input,
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #777777;
+}
 
-        /* Estilos comunes de los campos del formulario */
-        input,
-        select,
-        textarea {
-            width: 100%;
-            box-sizing: border-box;
-            padding: 10px;
-            border: 1px solid #777777;
-        }
+textarea {
+    resize: vertical;
+}
 
-        /* Permite cambiar únicamente la altura del área de texto */
-        textarea {
-            resize: vertical;
-        }
+/* Inciso e: Selectores de atributo. */
+input[type="submit"],
+input[type="reset"] {
+    width: auto;
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
 
-        /* Estilos de los botones Enviar y Limpiar */
-        input[type="submit"],
-        input[type="reset"] {
-            width: auto;
-            background-color: black;
-            color: white;
-            margin-top: 20px;
-            margin-right: 10px;
-            cursor: pointer;
-        }
+/* Incisos c y e: Personalización del pie de página. */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
 
-        /* Estilos del pie de página */
-        footer {
-            background-color: black;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
+/* Inciso j: Grid Layout para la galería de productos. */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
 
+/* Inciso e: Selectores, propiedades y valores CSS. */
+.tarjeta {
+    width: 100%;
+    background-color: #eeeeee;
+    border: 1px solid #999999;
+    padding: 15px;
+    text-align: center;
+    box-sizing: border-box;
+}
 
-        /* Galería que organiza los productos en cinco columnas */
-        .galeria {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 25px;
-        }
+/* Incisos g, h e i: Imágenes responsivas y transiciones. */
+.tarjeta img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    object-position: center;
+    background-color: white;
+    border: 1px solid #777777;
+    box-sizing: border-box;
+    transition: transform 0.3s;
+}
 
-        /* Diseño individual de cada tarjeta de producto */
-        .tarjeta {
-            width: 100%;
-            background-color: #eeeeee;
-            border: 1px solid #999999;
-            padding: 15px;
-            text-align: center;
-            box-sizing: border-box;
-        }
+/* Inciso h: Transformación mediante scale. */
+.tarjeta img:hover {
+    transform: scale(1.05);
+}
 
-        /* Tamaño y adaptación de las imágenes de productos */
-        .tarjeta img {
-            width: 100%;
-            height: 190px;
-            object-fit: contain;
-            object-position: center;
-            background-color: white;
-            border: 1px solid #777777;
-            box-sizing: border-box;
-            transition: transform 0.3s;
-        }
+.tarjeta h3 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
 
-        /* Efecto de ampliación al colocar el cursor sobre una imagen */
-        .tarjeta img:hover {
-            transform: scale(1.05);
-        }
+.tarjeta p {
+    min-height: 60px;
+}
 
-        /* Espaciado de los nombres de los productos */
-        .tarjeta h3 {
-            margin-top: 15px;
-            margin-bottom: 15px;
-        }
+.tarjeta a {
+    display: inline-block;
+    margin-top: 10px;
+}
 
-        /* Mantiene una altura uniforme en las descripciones */
-        .tarjeta p {
-            min-height: 60px;
-        }
+/* Incisos i y j: Media queries y Grid Layout. */
+@media (max-width: 1000px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
 
-        /* Estilos básicos del enlace para cotizar */
-        .tarjeta a {
-            display: inline-block;
-            margin-top: 10px;
-        }
+/* Inciso i: Diseño responsivo para celulares. */
+@media (max-width: 600px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
 
-        /* Diseño adaptable para pantallas medianas */
-        @media (max-width: 1000px) {
+/* Inciso e: Selector universal. */
+* {
+    box-sizing: border-box;
+}
 
-            .galeria {
-                grid-template-columns: repeat(2, 1fr);
-            }
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
 
-        }
+/* Inciso j: Encabezado mediante Flexbox. */
+header {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #2d2d2d;
+}
 
-        /* Diseño adaptable para celulares */
-        @media (max-width: 600px) {
+header img {
+    width: 60px;
+    height: auto;
+}
 
-            .galeria {
-                grid-template-columns: 1fr;
-            }
+header h1 {
+    font-size: 22px;
+    margin: 0;
+    color: white;
+}
 
-        }
+/* Inciso j: Menú de navegación mediante Flexbox. */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
 
-        * {
-            box-sizing: border-box;
-        }
+/* Inciso h: Transiciones CSS en los enlaces. */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 10px 4px;
+    border-bottom: 3px solid transparent;
+    transition: color 0.3s ease, border-color 0.3s ease;
+    margin-right: 0;
+}
 
-        body {
-            background-color: #f9f9f9;
-            color: #333;
-            line-height: 1.6;
-        }
+nav a:hover,
+nav a.activo {
+    color: #00cc44;
+    border-bottom: 3px solid #00cc44;
+    text-decoration: none;
+}
 
-        header {
-            background-color: #1a1a1a;
-            color: white;
-            padding: 15px 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid #2d2d2d;
-        }
+/* Inciso e: Personalización del contenido principal. */
+main {
+    padding: 30px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
 
-        header img {
-            width: 60px;
-            height: auto;
-        }
+.titulo {
+    text-align: center;
+    padding: 0;
+    margin-bottom: 25px;
+}
 
-        header h1 {
-            font-size: 22px;
-            margin: 0;
-            color: white;
-        }
+/* Inciso g: Personalización de tipografía. */
+.titulo h2 {
+    color: #1a1a1a;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
 
-        nav {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 25px;
-        }
+.contenedor,
+.tarjeta {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
 
-        nav a {
-            color: #ffffff;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 15px;
-            padding: 10px 4px;
-            border-bottom: 3px solid transparent;
-            transition: color 0.3s ease, border-color 0.3s ease;
-            margin-right: 0;
-        }
+.contenedor h2 {
+    color: #1a1a1a;
+    border-bottom: 2px solid #00cc44;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
 
-        nav a:hover,
-        nav a.activo {
-            color: #00cc44;
-            border-bottom: 3px solid #00cc44;
-            text-decoration: none;
-        }
+/* Inciso h: Transición y transformación de tarjetas. */
+.tarjeta {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
-        main {
-            padding: 30px 5%;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
 
-        .titulo {
-            text-align: center;
-            padding: 0;
-            margin-bottom: 25px;
-        }
+/* Inciso g: Personalización de imágenes. */
+.tarjeta img {
+    border: none;
+    border-radius: 6px;
+}
 
-        .titulo h2 {
-            color: #1a1a1a;
-            font-size: 28px;
-            margin-bottom: 8px;
-        }
+.tarjeta a {
+    color: #00aa33;
+    font-weight: bold;
+}
 
-        .contenedor,
-        .tarjeta {
-            background-color: white;
-            border: 1px solid #e0e0e0;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-        }
+/* Incisos d y e: Personalización de campos del formulario. */
+input,
+select,
+textarea {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
 
-        .contenedor h2 {
-            color: #1a1a1a;
-            border-bottom: 2px solid #00cc44;
-            padding-bottom: 8px;
-            margin-bottom: 20px;
-        }
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #00cc44;
+    box-shadow: 0 0 5px rgba(0, 204, 68, 0.3);
+}
 
-        .tarjeta {
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
+/* Inciso h: Transición CSS de los botones. */
+input[type="submit"],
+input[type="reset"] {
+    background-color: #1a1a1a;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 20px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
 
-        .tarjeta:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
-        }
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #00cc44;
+}
 
-        .tarjeta img {
-            border: none;
-            border-radius: 6px;
-        }
+footer {
+    background-color: #1a1a1a;
+    color: #bbb;
+    margin-top: 40px;
+}
 
-        .tarjeta a {
-            color: #00aa33;
-            font-weight: bold;
-        }
+/* Incisos i y j: Diseño responsivo mediante Flexbox. */
+@media (max-width: 992px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
 
-        input,
-        select,
-        textarea {
-            border: 1px solid #ccc;
-            border-radius: 4px;
-        }
+    nav {
+        justify-content: center;
+    }
+}
 
-        input:focus,
-        select:focus,
-        textarea:focus {
-            outline: none;
-            border-color: #00cc44;
-            box-shadow: 0 0 5px rgba(0, 204, 68, 0.3);
-        }
+/* Incisos i y j: Media query para pantallas pequeñas. */
+@media (max-width: 768px) {
+    main {
+        padding: 20px 4%;
+    }
 
-        input[type="submit"],
-        input[type="reset"] {
-            background-color: #1a1a1a;
-            color: white;
-            border: none;
-            border-radius: 4px;
-            padding: 12px 20px;
-            font-weight: bold;
-            transition: background-color 0.2s ease;
-        }
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
 
-        input[type="submit"]:hover,
-        input[type="reset"]:hover {
-            background-color: #00cc44;
-        }
+/* Incisos d e i: Contenido multimedia responsivo. */
+img,
+video,
+iframe {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
 
-        footer {
-            background-color: #1a1a1a;
-            color: #bbb;
-            margin-top: 40px;
-        }
+body {
+    overflow-x: hidden;
+}
 
-        @media (max-width: 992px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
-                text-align: center;
-            }
+/* Inciso j: Distribución del contenido mediante Grid Layout. */
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
 
-            nav {
-                justify-content: center;
-            }
-        }
+/* Inciso i: Media query para dispositivos móviles. */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
 
-        @media (max-width: 768px) {
-            main {
-                padding: 20px 4%;
-            }
+    .titulo h2 {
+        font-size: 22px;
+    }
 
-            nav {
-                flex-direction: column;
-                gap: 10px;
-            }
-        }
+    .contenedor {
+        padding: 18px;
+    }
 
-        img,
-        video,
-        iframe {
-            max-width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        body {
-            overflow-x: hidden;
-        }
-
-        main {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 25px;
-        }
-
-        @media (max-width: 480px) {
-            body {
-                font-size: 14px;
-            }
-
-            .titulo h2 {
-                font-size: 22px;
-            }
-
-            .contenedor {
-                padding: 18px;
-            }
-
-            input[type="submit"],
-            input[type="reset"] {
-                width: 100%;
-                margin-right: 0;
-            }
-        }
-
+    input[type="submit"],
+    input[type="reset"] {
+        width: 100%;
+        margin-right: 0;
+    }
+}
     
